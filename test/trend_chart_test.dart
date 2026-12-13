@@ -48,9 +48,9 @@ void main() {
       );
       expect(
         canvas,
-        paintsExactlyCountTimes(#drawCircle, 3),
-      ); // Two samples and the latest ring.
-      expect(canvas, paintsExactlyCountTimes(#drawPath, 0));
+        paintsExactlyCountTimes(#drawCircle, 1),
+      ); // Only the latest-reading ring; samples are joined by the line.
+      expect(canvas, paintsExactlyCountTimes(#drawPath, 1));
       expect(tester.takeException(), isNull);
     }
 
