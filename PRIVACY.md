@@ -338,8 +338,8 @@ Project contact: **glucofree.project@gmail.com**.
       and export process, response times.
 - [ ] Full data export/portability decision; iOS backup behaviour.
 - [ ] Children/minimum-age decision.
-- [ ] Align the in-app/web privacy pages (`web/privacy.html`, site) with
-      this notice; provide the user-facing version in the language(s) of
-      distribution.
+- [ ] Align the separately deployed website privacy page and any in-app
+      privacy text with this notice; provide the user-facing version in
+      the language(s) of distribution.
 - [ ] Professional privacy/legal review, and regulatory (for example MDR)
       assessment, before commercial distribution.

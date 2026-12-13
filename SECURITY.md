@@ -70,10 +70,11 @@ There is currently no bug-bounty programme.
 
 In scope:
 
-- The Flutter app in `lib/`, `android/`, `ios/` and `web/`.
+- The Flutter app in `lib/`, `android/` and `ios/`.
 - The Node.js server in `server/` (Dexcom OAuth proxy, meal recognition,
   optional clinical sync).
-- The public website in `site/`.
+- The public website is deployed separately and is out of scope for this
+  repository; report website issues through the project contact above.
 - Repository and CI configuration (`.github/`, dependency and secret
   scanning).
 

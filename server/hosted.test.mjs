@@ -16,13 +16,12 @@ async function run(t, env, provider = () => {
   });
 }
 
-test('the public landing is accessible before Dexcom setup', async t => {
+test('the backend root reports status without serving a website', async t => {
   const request = await run(t, {});
   const page = await request('/');
   assert.equal(page.status, 200);
-  assert.match(page.headers.get('content-type'), /^text\/html/);
-  const html = await page.text();
-  assert.match(html, /GlucoFree/);
+  assert.match(page.headers.get('content-type'), /^application\/json/);
+  assert.deepEqual(await page.json(), { service: 'glucofree-backend', status: 'ok' });
   assert.equal((await request('/', { method: 'HEAD' })).status, 200);
   assert.equal((await request('/healthz')).status, 204);
   for (const path of ['/server/index.mjs', '/render.yaml', '/.env', '/api/other', '/%2e%2e%2fserver/index.mjs']) {

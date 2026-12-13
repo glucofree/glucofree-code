@@ -1,8 +1,10 @@
 # Contributing to GlucoFree
 
 Thanks for your interest in GlucoFree, an open-source (GPL-3.0-only),
-all-in-one diabetes-care app: a Flutter app (`lib/`, `android/`, `ios/`,
-`web/`) plus a Node.js server (`server/`). GlucoFree is in alpha and not
+all-in-one diabetes-care app: a Flutter app (`lib/`, `android/`, `ios/`)
+plus a Node.js server (`server/`). The public website is deployed
+separately; this repository does not publish GitHub Pages and the Flutter
+web target is not currently supported. GlucoFree is in alpha and not
 yet ready for general distribution, so expect fast-moving code and please
 discuss larger changes in an issue before investing significant work.
 
@@ -90,8 +92,9 @@ build at production health data.
    node --test server/index.test.mjs server/hosted.test.mjs server/clinical.test.mjs
    ```
 
-   CI runs the same analyze/test jobs plus Gitleaks secret scanning on
-   every pull request; all checks must be green before merge.
+   CI runs the same analyze/test jobs plus Gitleaks secret scanning and a
+   debug Android APK build on every pull request; all checks must be
+   green before merge.
 5. Describe in the pull request: what changed and why, how you tested it,
    any behaviour change for alerts/retention/privacy, and screenshots only
    with synthetic data.
