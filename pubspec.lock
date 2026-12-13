@@ -109,10 +109,10 @@ packages:
     dependency: "direct main"
     description:
       name: bluetooth_low_energy
-      sha256: "9bc5b53968a99b2b05a50654fc751b8b89859ec0a998c76ad47c768ca4d486d6"
+      sha256: ac70d6f95c54df943b40d58b0be6cce1ed49ae8b76219d03386cb6c56e06ba5a
       url: "https://pub.dev"
     source: hosted
-    version: "6.2.0"
+    version: "6.2.1"
   bluetooth_low_energy_android:
     dependency: transitive
     description:
@@ -709,10 +709,10 @@ packages:
     dependency: "direct main"
     description:
       name: material_ui
-      sha256: a6b19012df437a356cbc01f8ea22a105e07194c47c9a6009da0032a0ce35c4ab
+      sha256: a18af9f26adffed477925df0217e9a34e0ec932c5a67cc5588a7fa1e21e1cad7
       url: "https://pub.dev"
     source: hosted
-    version: "1.11.1"
+    version: "1.13.0"
   meta:
     dependency: transitive
     description:
