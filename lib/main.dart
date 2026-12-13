@@ -831,7 +831,7 @@ class _CgmAppState extends State<CgmApp> {
           }
         }
         if (useBle) {
-          return bleLocal!.history.toList();
+          return bleLocal.history.toList();
         }
         try {
           final archived = await _careHistory.readWindow(start, end);
@@ -1328,81 +1328,6 @@ class _CgmAppState extends State<CgmApp> {
               ],
             ),
           ],
-          const SizedBox(height: 12),
-        ],
-        Semantics(
-          liveRegion: true,
-          child: _statusTag(
-            context,
-            Icons.bluetooth_rounded,
-            connection.status,
-          ),
-        ),
-      ]),
-      const SizedBox(height: 16),
-      _accountPanel(context),
-      const SizedBox(height: 16),
-      _panel(context, [FollowerServicesPanel(service: _workspaceService)]),
-      if (widget.clinical case final sync?) ...[
-        const SizedBox(height: 16),
-        _panel(context, [
-          ClinicalCloudPanel(sync: sync, history: connection.history),
-        ]),
-      ],
-    ]);
-  }
-
-  Widget _aidexSettings(
-    BuildContext context,
-    DirectSensorConnection connection,
-  ) {
-    final theme = Theme.of(context);
-    return _pageContent([
-      Text('Connessioni', style: theme.textTheme.headlineMedium),
-      const SizedBox(height: 20),
-      _panel(context, [
-        Text('AiDEX / LinX', style: theme.textTheme.titleLarge),
-        const SizedBox(height: 8),
-        if (connection.supported) ...[
-          const Text(
-            'Inserisci il seriale di un sensore con una sessione già avviata.',
-          ),
-          const SizedBox(height: 12),
-          TextField(
-            controller: _serial,
-            enabled: !connection.busy,
-            textCapitalization: TextCapitalization.characters,
-            autocorrect: false,
-            enableSuggestions: false,
-            onChanged: (_) => connection.clearSearch(),
-            decoration: const InputDecoration(labelText: 'Numero di serie'),
-          ),
-          const SizedBox(height: 12),
-          Wrap(
-            spacing: 8,
-            runSpacing: 8,
-            children: [
-              OutlinedButton(
-                onPressed: connection.busy
-                    ? null
-                    : () {
-                        FocusScope.of(context).unfocus();
-                        connection.search(_serial.text);
-                      },
-                child: const Text('Cerca sensore'),
-              ),
-              if (connection.canConnect)
-                FilledButton(
-                  onPressed: connection.connect,
-                  child: const Text('Abbina sensore'),
-                ),
-              if (connection.hasSession)
-                OutlinedButton(
-                  onPressed: connection.disconnect,
-                  child: const Text('Disconnetti'),
-                ),
-            ],
-          ),
           const SizedBox(height: 12),
         ],
         Semantics(
