@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:gravity="top" android:orientation="vertical" android:padding="6dp" android:background="#171B1B">
+    <TextView android:id="@+id/widget_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="GlucoFree" android:textColor="#78E5BF" android:textSize="11sp" android:fontFamily="sans-serif-medium" android:singleLine="true" />
+    <LinearLayout android:id="@+id/widget_action_group" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical" android:visibility="gone">
+        <ImageView android:id="@+id/widget_action_icon" android:layout_width="18dp" android:layout_height="18dp" android:contentDescription="Calcola carboidrati da una foto" android:src="@drawable/ic_widget_camera" />
+        <TextView android:id="@+id/widget_action_label" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="Calcola\nDa foto" android:textColor="#E6ECEA" android:textSize="8sp" android:fontFamily="sans-serif-medium" android:maxLines="2" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/widget_reading_row" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="4dp">
+        <TextView android:id="@+id/widget_value" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="—" android:textColor="#78E5BF" android:textSize="31sp" android:fontFamily="sans-serif-rounded-medium" android:fontFeatureSettings="tnum" android:singleLine="true" android:ellipsize="end" />
+        <TextView android:id="@+id/widget_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="mg/dL" android:textColor="#B6C2BE" android:textSize="10sp" android:singleLine="true" />
+        <TextView android:id="@+id/widget_trend" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:textColor="#78E5BF" android:textSize="10sp" android:fontFamily="sans-serif-medium" android:fontFeatureSettings="tnum" android:singleLine="true" android:ellipsize="end" android:visibility="gone" />
+    </LinearLayout>
+    <TextView android:id="@+id/widget_detail" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#E6ECEA" android:textSize="11sp" android:singleLine="true" android:ellipsize="end" android:paddingBottom="4dp" />
+    <ImageView android:id="@+id/widget_chart" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:minHeight="64dp" android:scaleType="fitCenter" android:adjustViewBounds="false" android:contentDescription="Grafico glicemia nelle ultime tre ore" android:visibility="gone" />
+    <TextView android:id="@+id/widget_summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#B6C2BE" android:textSize="10sp" android:maxLines="2" android:ellipsize="end" android:paddingTop="3dp" android:visibility="gone" />
+    <LinearLayout android:id="@+id/widget_links" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="3dp" android:visibility="gone">
+        <LinearLayout android:id="@+id/widget_link_overview" android:contentDescription="Home" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:paddingTop="3dp" android:paddingBottom="3dp">
+            <ImageView android:id="@+id/widget_icon_overview" android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_widget_home" />
+            <TextView android:id="@+id/widget_label_overview" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="Home" android:textColor="#B6C2BE" android:textSize="7sp" android:singleLine="true" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/widget_link_settings" android:contentDescription="Preferenze" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:paddingTop="3dp" android:paddingBottom="3dp">
+            <ImageView android:id="@+id/widget_icon_settings" android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_widget_tune" />
+            <TextView android:id="@+id/widget_label_settings" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="Impost." android:textColor="#B6C2BE" android:textSize="7sp" android:singleLine="true" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/widget_link_connections" android:contentDescription="Sensori" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:paddingTop="3dp" android:paddingBottom="3dp">
+            <ImageView android:id="@+id/widget_icon_connections" android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_widget_link" />
+            <TextView android:id="@+id/widget_label_connections" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="Sensori" android:textColor="#B6C2BE" android:textSize="7sp" android:singleLine="true" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/widget_link_diary" android:contentDescription="Diario" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:paddingTop="3dp" android:paddingBottom="3dp">
+            <ImageView android:id="@+id/widget_icon_diary" android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_widget_diary" />
+            <TextView android:id="@+id/widget_label_diary" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="Diario" android:textColor="#B6C2BE" android:textSize="7sp" android:singleLine="true" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/widget_link_carbs" android:contentDescription="Carboidrati" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:paddingTop="3dp" android:paddingBottom="3dp">
+            <ImageView android:id="@+id/widget_icon_carbs" android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_widget_carbs" />
+            <TextView android:id="@+id/widget_label_carbs" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="Carb." android:textColor="#B6C2BE" android:textSize="7sp" android:singleLine="true" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

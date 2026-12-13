@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="widget_glucose">Glicemia · valore</string><string name="widget_desc_glucose">Il valore glicemico corrente in un formato compatto</string>
+  <string name="widget_trend">Glicemia · tendenza</string><string name="widget_desc_trend">Valore, direzione e ora dell’ultima lettura</string>
+  <string name="widget_chart">Glicemia · grafico 3 ore</string><string name="widget_desc_chart">Grafico leggibile delle ultime tre ore</string>
+  <string name="widget_diary">Diario · ultimo evento</string><string name="widget_desc_diary">Ultimo evento e riepilogo del diario</string>
+  <string name="widget_carbs">Calcola carboidrati · foto</string><string name="widget_desc_carbs">Apri il calcolo dei carboidrati da una foto del pasto</string>
+  <string name="widget_overview">Riepilogo · collegamenti</string><string name="widget_desc_overview">Glicemia, tendenza, diario, carboidrati e navigazione</string>
+  <string name="widget_overview_chart">Riepilogo · grafico</string><string name="widget_desc_overview_chart">Riepilogo completo con grafico e collegamenti</string>
+</resources>

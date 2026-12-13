@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/widget_desc_diary"
+    android:initialKeyguardLayout="@layout/widget_glucofree"
+    android:initialLayout="@layout/widget_glucofree"
+    android:previewImage="@drawable/widget_preview_diary"
+    android:targetCellWidth="2"
+    android:targetCellHeight="2"
+    android:minWidth="112dp"
+    android:minHeight="88dp"
+    android:minResizeWidth="78dp"
+    android:minResizeHeight="50dp"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="0"
+    android:widgetCategory="home_screen" />

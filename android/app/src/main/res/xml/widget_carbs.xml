@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/widget_desc_carbs"
+    android:initialKeyguardLayout="@layout/widget_glucofree"
+    android:initialLayout="@layout/widget_glucofree"
+    android:previewImage="@drawable/widget_preview_carbs"
+    android:targetCellWidth="1"
+    android:targetCellHeight="1"
+    android:minWidth="54dp"
+    android:minHeight="54dp"
+    android:minResizeWidth="50dp"
+    android:minResizeHeight="50dp"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="0"
+    android:widgetCategory="home_screen" />

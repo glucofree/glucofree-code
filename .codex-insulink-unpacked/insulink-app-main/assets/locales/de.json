@@ -1,0 +1,2114 @@
+{
+  "date": {
+    "today": "Heute",
+    "yesterday": "Gestern",
+    "previous_day": "Vorheriger Tag",
+    "next_day": "Nächster Tag",
+    "range": "# bis #",
+    "weekday": {
+      "1": "Mo",
+      "2": "Di",
+      "3": "Mi",
+      "4": "Do",
+      "5": "Fr",
+      "6": "Sa",
+      "7": "So"
+    },
+    "month": {
+      "1": "Jan",
+      "2": "Feb",
+      "3": "Mär",
+      "4": "Apr",
+      "5": "Mai",
+      "6": "Jun",
+      "7": "Jul",
+      "8": "Aug",
+      "9": "Sep",
+      "10": "Okt",
+      "11": "Nov",
+      "12": "Dez"
+    }
+  },
+  "alert": {
+    "ok": "OK",
+    "continue": "Weiter",
+    "cancel": "Abbrechen",
+    "close": "Schließen",
+    "explain": "Erklärung",
+    "done": "Fertig",
+    "delete": "Löschen"
+  },
+  "permission": {
+    "next": "Erlauben",
+    "continue": "Weiter",
+    "camera": {
+      "title": "Kamera",
+      "body": "Insulink nutzt die Kamera, um beim Koppeln eines Sensors den QR-Code und bei Lebensmitteln den Barcode zu scannen."
+    },
+    "bluetooth": {
+      "title": "Bluetooth",
+      "body": "Insulink verbindet sich über Bluetooth mit deinem Dexcom G7, um deine Glukose zu lesen. Ohne Bluetooth findet die App deinen Sensor nicht."
+    },
+    "notification": {
+      "title": "Benachrichtigungen",
+      "body": "Glukose-Alarme warnen dich bei hohen und niedrigen Werten, auch wenn die App geschlossen ist. Erlaube Benachrichtigungen, damit du sie nicht verpasst."
+    },
+    "dnd": {
+      "title": "Kritische Alarme",
+      "body": "Erlaube Insulink, „Nicht stören\" und den Lautlos-Modus zu umgehen, damit ein dringender Tief- oder Hochwert auch dann ertönt, wenn dein Handy stummgeschaltet ist."
+    },
+    "battery": {
+      "title": "Im Hintergrund laufen",
+      "body": "Nimm Insulink von der Akku-Optimierung aus, damit dein Sensor weiter gelesen wird, wenn die App geschlossen ist. Ohne das kann Android die Verbindung beenden."
+    },
+    "activity": {
+      "title": "Aktivität & Schritte",
+      "body": "Erlaube Insulink den Zugriff auf die Bewegungsdaten, um deine Schritte im Sport-Bereich zu zählen."
+    }
+  },
+  "legal": {
+    "title": "Willkommen bei Insulink",
+    "subtitle": "Bevor du startest, lies und akzeptiere bitte unsere Bedingungen.",
+    "continue": "Los geht's",
+    "checkbox": {
+      "prefix": "Ich akzeptiere die ",
+      "terms": "AGB",
+      "and": " und ",
+      "privacy": "Datenschutzerklärung",
+      "suffix": "."
+    }
+  },
+  "auth": {
+    "title": "Willkommen",
+    "subtitle_signin": "Melde dich mit deinem Konto an.",
+    "subtitle_signup": "Erstelle dein Konto",
+    "name": "Name",
+    "password": "Passwort",
+    "show_password": "Passwort anzeigen",
+    "name_hint": "Dein Name",
+    "signin": "Anmelden",
+    "signup": "Konto erstellen",
+    "to_signup": {
+      "prefix": "Noch kein Konto?",
+      "link": "Registrieren"
+    },
+    "to_signin": {
+      "prefix": "Bereits ein Konto?",
+      "link": "Anmelden"
+    },
+    "error": {
+      "invalid": "Name oder Passwort ist falsch.",
+      "signup_failed": "Konto konnte nicht erstellt werden. Bitte überprüfe deine Angaben.",
+      "network": "Verbindung fehlgeschlagen. Bitte versuche es erneut.",
+      "throttled": "Zu viele Versuche. Bitte warte ein paar Minuten und versuche es dann erneut.",
+      "password_short": "Das Passwort muss mindestens 10 Zeichen lang sein."
+    },
+    "continue_offline": "Ohne Konto fortfahren"
+  },
+  "connection": {
+    "logout": "Deine Sitzung ist abgelaufen. Bitte melde dich erneut an."
+  },
+  "overview": {
+    "label": "Übersicht",
+    "chart": {
+      "empty": "Noch keine Messwerte",
+      "hour": "# Uhr",
+      "now": "Jetzt",
+      "axis_now": "jetzt",
+      "show_meals": "Mahlzeiten anzeigen",
+      "show_slope": "Steigung statt Glukose zeigen",
+      "hide_compression": "Kompressions-Lows im Schlaf ausblenden",
+      "insulin": {
+        "_": "Insulin",
+        "basal": "Basal",
+        "bolus": "Bolus",
+        "empty": "In diesem Zeitraum wurde kein Insulin abgegeben.",
+        "at_moment": "Bolus um # Uhr",
+        "over_hour": "Basal, # bis # Uhr"
+      }
+    },
+    "time_in_range": "Zeit im Zielbereich",
+    "time_in_range_window": "Letzte 24h",
+    "glucose": "Glukose",
+    "connect": "Verbinden",
+    "connecting": "Verbinde…",
+    "pairing_code": "Kopplungscode",
+    "next": "Nächste",
+    "overdue": "überfällig",
+    "waiting": "warte…",
+    "searching": {
+      "_": "Suche Sensor…",
+      "hint": "Verbindung wird hergestellt. Halte den Sensor in der Nähe."
+    },
+    "warmup": {
+      "title": "Sensor wärmt sich auf",
+      "hint": "Der erste Wert kommt gegen # Uhr.",
+      "minutes": "# min"
+    },
+    "empty": {
+      "title": "Kein Sensor verbunden",
+      "body": "Richte deinen Dexcom G7 auf der Sensor-Seite ein, um deine Glukosewerte zu sehen.",
+      "action": "Zur Sensor-Seite"
+    },
+    "silent": {
+      "tones": {
+        "title": "Alarmtöne stummgeschaltet",
+        "hint": "Alarme erscheinen und vibrieren weiterhin"
+      },
+      "all": {
+        "title": "Stummschaltung aktiv",
+        "hint": "Alarme sind stummgeschaltet"
+      }
+    },
+    "battery": {
+      "saving": {
+        "title": "Akkusparmodus aktiv",
+        "hint": "Aktivitätserkennung pausiert"
+      },
+      "extreme": {
+        "title": "Extremer Akkusparmodus aktiv",
+        "hint": "Aktivitätserkennung, Puls-Band und Prognose pausiert"
+      }
+    },
+    "mode": {
+      "until": "bis #",
+      "end": "zum Beenden tippen"
+    },
+    "advisory_bolus": "# E über die Benachrichtigung abgegeben, um # Uhr.",
+    "restore": {
+      "title": "Sensor aus deinem Konto",
+      "scan_hint": "Zum Übernehmen das Handy kurz an den Sensor halten.",
+      "use": "Übernehmen",
+      "scan": "Scannen",
+      "dismiss": "Nicht jetzt",
+      "more": "Weitere Sensoren: #"
+    },
+    "active_insulin": {
+      "_": "Aktives Insulin",
+      "title": "Insulin",
+      "summary": "Letzte Dosis # um ##",
+      "until": "Noch aktiv bis #",
+      "doses": "Aktive Dosen",
+      "total": "Gesamt aktiv",
+      "remaining": "# E aktiv",
+      "of_bolus": "von # E Bolus",
+      "empty": "Keine aktiven Insulindosen.",
+      "no_doses": "Keine selbst gespritzte Dosis wirkt gerade.",
+      "from_pump": "Über dem Basalprogramm abgegeben",
+      "layer": {
+        "boluses": "Deine Boli",
+        "micro_boluses": "Mini-Boli",
+        "rate": "Temporäre Rate",
+        "total": "Gesamt"
+      },
+      "planned": "Verzögerter Bolus, noch geplant"
+    },
+    "boxes": {
+      "all": "Alle Werte",
+      "all_hint": "Alle Werte, auch die, deren Box du auf der Übersicht ausgeblendet hast. Tippe einen an, um den Verlauf zu sehen oder einen neuen einzutragen."
+    },
+    "pod_alerts": "Der Pod meldet eine Warnung",
+    "pod_card": {
+      "title": "Pod",
+      "open": "Pumpe",
+      "dismiss": "Ausblenden"
+    },
+    "devices": "Geräte",
+    "chart_window": "24 Std.",
+    "in_range_window": "im Zielbereich, 24 Std.",
+    "trend": {
+      "rising_fast": "Steigt schnell",
+      "rising": "Steigt",
+      "stable": "Stabil",
+      "falling": "Fällt",
+      "falling_fast": "Fällt schnell",
+      "per_min": "# pro Min."
+    }
+  },
+  "analysis": {
+    "label": "Analyse",
+    "tab": {
+      "ranges": "Bereiche",
+      "history": "Verlauf",
+      "averages": "Kennwerte",
+      "patterns": "Muster",
+      "events": "Ereignisse",
+      "forecast": "Prognose"
+    },
+    "empty": "Noch keine Glukosedaten",
+    "events": {
+      "empty": "Noch keine Ereignisse",
+      "count_low": "Unterzucker",
+      "count_high": "Überzucker",
+      "type": {
+        "glucose_low": "Unterzucker",
+        "glucose_low_urgent": "Akuter Unterzucker",
+        "glucose_high": "Überzucker",
+        "glucose_high_urgent": "Akuter Überzucker",
+        "signal_loss": "Signalverlust",
+        "new_sensor": "Neuer Sensor",
+        "sensor_stopped": "Sensor gestoppt"
+      }
+    },
+    "window": {
+      "d1": "1 T",
+      "d3": "3 T",
+      "d7": "7 T",
+      "d30": "30 T",
+      "d90": "90 T"
+    },
+    "avg": {
+      "mean": "Ø Glukose",
+      "gmi": "GMI",
+      "cv": "Variabilität (CV)",
+      "sd": "Standardabweichung",
+      "max": "Höchster Wert",
+      "min": "Niedrigster Wert"
+    },
+    "patterns": {
+      "title": "Ø nach Tageszeit",
+      "hint": "Durchschnittliche Glukose je Stunde des Tages",
+      "mean": "Ø",
+      "spread": "Streuung"
+    },
+    "history_chart": {
+      "title_hour": "Stundendurchschnitt",
+      "title_day": "Tagesdurchschnitt",
+      "title_month": "Monatsdurchschnitt",
+      "hint_hour": "Ø Glukose je Stunde mit Streuung",
+      "hint_day": "Ø Glukose je Tag mit Streuung",
+      "hint_month": "Ø Glukose je Monat mit Streuung"
+    },
+    "range": {
+      "very_high": "Sehr hoch",
+      "high": "Hoch",
+      "in_range": "Im Zielbereich",
+      "in_range_share": "im Zielbereich",
+      "low": "Niedrig",
+      "very_low": "Sehr niedrig"
+    },
+    "forecast": {
+      "horizon": "# min",
+      "skill": "Skill-Score",
+      "matched": "Bewertet",
+      "points": "Punkte",
+      "mae": "Ø Abweichung",
+      "rmse": "RMSE",
+      "persistence": "RMSE unverändert",
+      "coverage": "Im Band",
+      "empty": "Noch keine Bewertung möglich",
+      "empty_hint": "Sobald ein Modell für dich trainiert ist und Messwerte vorliegen, wird die Vorhersage hier bewertet.",
+      "measured": "Gemessen",
+      "predicted": "Prognose",
+      "hint": "Skill-Score über 0 heißt: besser als die Annahme, dass der Wert bleibt, wo er ist. Bewertet wird das Modell auf Daten, mit denen es auch trainiert wurde. Die Werte fallen daher eher zu gut aus.",
+      "unmatched": "Noch keine Messwerte zum Abgleich",
+      "unmatched_hint": "Es liegen Vorhersagen vor, aber für ihren Zeitpunkt keine Messwerte auf diesem Gerät."
+    },
+    "weekly": {
+      "title": "Wochenrückblick",
+      "open": "Wochenrückblick öffnen",
+      "previous": "Vorherige Woche",
+      "next": "Nächste Woche",
+      "empty": "In dieser Woche wurde nichts aufgezeichnet",
+      "glucose": "Glukose",
+      "insulin": "Insulin und Ernährung",
+      "activity": "Aktivität",
+      "below": "Unter dem Zielbereich",
+      "above": "Über dem Zielbereich",
+      "total_insulin": "Insulin gesamt",
+      "steps": "Schritte pro Tag",
+      "sleep": "Schlaf pro Nacht",
+      "trainings": "Trainings",
+      "compared": "Die Pfeile vergleichen jeden Wert mit der Vorwoche.",
+      "notification": {
+        "title": "Dein Wochenrückblick",
+        "body": "Zeit im Zielbereich # %, Durchschnitt ##, Unterzuckerungen ###.",
+        "before": "Vorwoche: # %.",
+        "suggestions": "Die letzten 30 Tage legen Änderungen an deinen Einstellungen nahe. Zum Ansehen tippen."
+      },
+      "suggestions_hint": "Basalprofil und Bolusfaktoren, geprüft an den letzten 30 Tagen."
+    }
+  },
+  "sensor": {
+    "label": "Sensor",
+    "manage": "Sensor verwalten",
+    "unit": {
+      "day": "T"
+    },
+    "info": {
+      "status": "Status",
+      "device": "Gerät",
+      "session": "Sitzung",
+      "battery": "Batterie",
+      "empty": "Noch keine Sensordaten",
+      "title": "Sensordaten",
+      "live": "Aktuelle Messung"
+    },
+    "disconnect": "Trennen",
+    "status": {
+      "connected": "Verbunden",
+      "disconnected": "Getrennt",
+      "paired": "Gekoppelt",
+      "unpaired": "Nicht gekoppelt",
+      "searching": "Suche Sensor…",
+      "warmup": "Aufwärmen, noch # min"
+    },
+    "searching": {
+      "hint": "Halte den Sensor in der Nähe."
+    },
+    "pair": {
+      "title": "Sensor koppeln",
+      "hint": "Kopplungscode eingeben zum Verbinden",
+      "scan": "Code scannen",
+      "scan_hint": "Richte die Kamera auf den Code auf der Sensorverpackung.",
+      "libre": {
+        "title": "Libre 3 aktivieren",
+        "hint": "Halte den Sensor zum Aktivieren an die Rückseite deines Handys (NFC).",
+        "activate": "Sensor scannen (NFC)",
+        "account": "LibreView-Konto-ID (optional)",
+        "account_hint": "Leer lassen ist okay. Für die Übernahme eines bereits aktivierten Sensors die numerische LibreView-Konto-ID eintragen.",
+        "scanning": "Halte den Sensor an dein Handy…",
+        "failed": "NFC-Scan fehlgeschlagen. Bitte erneut versuchen.",
+        "done": "Sensor gescannt",
+        "cancel": "Scan abbrechen",
+        "connecting": "Verbinde mit Sensor…"
+      }
+    },
+    "life": {
+      "title": "Haltbarkeit",
+      "remaining": "noch # Tage",
+      "remaining_hours": "noch # Stunden",
+      "remaining_minutes": "noch # Minuten",
+      "grace": "noch # Std.",
+      "grace_minutes": "noch # Min."
+    },
+    "control": {
+      "end_session": "Sitzung beenden",
+      "end_session_confirm": "Beenden",
+      "stop_sensor": "Sensor stoppen",
+      "stop_sensor_confirm": "Stopp",
+      "end_session_title": "Sitzung beenden?",
+      "end_session_body": "Das Auslesen wird gestoppt. Die Kopplung bleibt erhalten, du kannst dich später wieder verbinden.",
+      "stop_sensor_title": "Sensor stoppen?",
+      "stop_sensor_body": "Der Sensor wird entkoppelt: gespeicherter Schlüssel und Verlauf werden gelöscht. Der physische Sensor läuft weiter.",
+      "forget_auth_reason": "Bestätige, um diesen Sensor zu vergessen"
+    },
+    "log": "Log",
+    "copy": "Kopieren",
+    "log_copied": "# Log-Zeilen kopiert",
+    "field": {
+      "state": "Status",
+      "last_reading": "Letzter Messwert",
+      "started": "Gestartet",
+      "expires": "Läuft ab",
+      "age": "Alter",
+      "calibration": "Kalibrierung",
+      "last_cal_bg": "Letzter Kal.-BZ",
+      "firmware": "Firmware",
+      "software": "Software-Nr.",
+      "hardware": "Hardware",
+      "algorithm": "Algorithmus",
+      "silicon": "Silicon",
+      "serial": "Seriennummer",
+      "session": "Sitzung",
+      "warmup": "Aufwärmen",
+      "max_days": "Max. Tage",
+      "voltage": "Spannung",
+      "runtime": "Laufzeit",
+      "temperature": "Temperatur",
+      "mac": "Adresse",
+      "predicted": "Prognose",
+      "trend": "Trend"
+    },
+    "value": {
+      "expired": "abgelaufen",
+      "cal_allowed": "erlaubt",
+      "cal_not_allowed": "nicht erlaubt"
+    },
+    "state": {
+      "none": "keiner",
+      "session_stopped": "Sitzung gestoppt",
+      "warmup": "Aufwärmen",
+      "excess_noise": "zu viel Rauschen",
+      "bg1_needed": "1. von 2 BZ benötigt",
+      "bg2_needed": "2. von 2 BZ benötigt",
+      "ok": "OK",
+      "needs_calibration": "Kalibrierung nötig",
+      "calibration_error": "Kalibrierungsfehler",
+      "sensor_failed": "Sensor fehlgeschlagen",
+      "out_of_calibration": "außerhalb der Kalibrierung",
+      "calibration_requested": "Kalibrierung angefordert",
+      "session_expired": "Sitzung abgelaufen",
+      "session_failed": "Sitzung fehlgeschlagen",
+      "temporary_issue": "vorübergehendes Problem",
+      "sensor_declining": "Sensor lässt nach"
+    },
+    "type": {
+      "_": "Sensortyp",
+      "g7": "Dexcom G7",
+      "libre3": "FreeStyle Libre 3"
+    },
+    "stuck_value": {
+      "title": "Sensorwert unverändert",
+      "body": "Genau # seit ##. Der Sensor liefert womöglich falsche Werte. Prüfe mit einem Blutzuckertest."
+    },
+    "companions": {
+      "title": "Weitere Sensoren",
+      "add": "Weiteren Sensor hinzufügen",
+      "cancel_add": "Hinzufügen abbrechen",
+      "warming_up": "Wärmt sich auf",
+      "waiting": "Wartet auf den ersten Wert",
+      "takes_over": "wird nach dem Aufwärmen zum Hauptsensor",
+      "stop": "Diesen Sensor stoppen",
+      "stop_title": "Diesen Sensor stoppen?",
+      "stop_body": "Nur dieser Sensor wird entkoppelt. Der Hauptsensor und die anderen Sensoren lesen weiter.",
+      "make_primary_title": "Als Hauptsensor verwenden?",
+      "make_primary_body": "Verlauf, Alarme und Synchronisierung kommen dann von diesem Sensor. Der bisherige Hauptsensor läuft daneben weiter.",
+      "make_primary_confirm": "Wechseln"
+    }
+  },
+  "pump": {
+    "label": "Pumpe",
+    "status": {
+      "_": "Pod-Status",
+      "no_pod": "Kein Pod gekoppelt",
+      "no_pod_hint": "Fülle einen Omnipod DASH mit Insulin, dann koppelt Insulink ihn direkt.",
+      "lifecycle": "Zustand",
+      "delivery": "Abgabe",
+      "reservoir": "Reservoir",
+      "reservoir_plenty": "Mehr als messbar",
+      "reservoir_plenty_short": "> 50 E",
+      "age": "Laufzeit",
+      "expires_in": "Läuft ab in",
+      "alerts": "Aktive Warnungen",
+      "no_alerts": "Keine",
+      "last_read": "Zuletzt gelesen",
+      "never_read": "Noch nicht gelesen",
+      "stale": "Status ist veraltet. Tippen zum Neulesen.",
+      "unfinished": "Dieser Pod ist gekoppelt, aber noch nicht aktiv. Setze die Aktivierung fort, damit er Insulin abgibt.",
+      "no_pod_steps": {
+        "fill": "Pod mit Insulin füllen",
+        "body": "Noch nicht am Körper anlegen"
+      }
+    },
+    "action": {
+      "refresh": "Status lesen",
+      "suspend": "Abgabe stoppen",
+      "deactivate": "Pod deaktivieren",
+      "silence": "Warnungen quittieren",
+      "activate": "Pod aktivieren",
+      "deactivate_confirm": "Deaktivieren",
+      "resume": "Abgabe fortsetzen",
+      "deactivate_auth_reason": "Deaktivieren des Pods bestätigen",
+      "resume_activation": "Aktivierung fortsetzen",
+      "test_beep": "Testton abspielen",
+      "forget": "Pod vergessen",
+      "forget_confirm": "Vergessen",
+      "forget_auth_reason": "Vergessen des Pods bestätigen"
+    },
+    "stop": {
+      "_": "Abgabe stoppen?",
+      "body": "Stoppt Basal und einen laufenden Bolus sofort. Der Pod piept zur Bestätigung.",
+      "confirm": "Stoppen"
+    },
+    "lifecycle": {
+      "filled": "Gefüllt",
+      "uid_set": "Gekoppelt",
+      "priming": "Wird vorbereitet",
+      "basal_set": "Basal programmiert",
+      "running": "Läuft",
+      "running_low": "Läuft, Reservoir niedrig",
+      "alarm": "Alarm",
+      "deactivated": "Deaktiviert",
+      "unknown": "Unbekannt"
+    },
+    "delivery": {
+      "suspended": "Gestoppt",
+      "basal": "Basal",
+      "temp_basal": "Temporäres Basal",
+      "priming": "Vorbereitung",
+      "bolus_basal": "Bolus + Basal",
+      "bolus_temp": "Bolus + temp. Basal",
+      "unknown": "Unbekannt"
+    },
+    "alert": {
+      "auto_off": "Automatische Abschaltung",
+      "multi_command": "Mehrfachbefehl",
+      "expiration_imminent": "Ablauf unmittelbar",
+      "user_set_expiration": "Eigene Ablaufwarnung",
+      "low_reservoir": "Reservoir niedrig",
+      "suspend_in_progress": "Stopp läuft",
+      "suspend_ended": "Stopp beendet",
+      "expiration": "Pod läuft ab"
+    },
+    "restore": {
+      "_": "Pod aus deinem Konto",
+      "remaining": "noch #",
+      "use": "Übernehmen",
+      "discard": "Nicht mehr da",
+      "discard_title": "Diesen Pod nicht mehr vorschlagen?",
+      "discard_body": "Sage das nur für einen Pod, der nicht mehr am Körper ist. Er bleibt in deinem Pumpenverlauf, wird aber nicht mehr vorgeschlagen. Einen Pod, den du noch trägst, kannst du hier danach nicht mehr übernehmen.",
+      "discard_confirm": "Verwerfen"
+    },
+    "activate": {
+      "title": "Pod aktivieren",
+      "explain_title": "Pod aktivieren",
+      "explain_body": "Fülle den Pod mit Insulin und lege ihn bereit, noch nicht an den Körper. Insulink sucht ihn dann und bereitet ihn vor. Der Fingerabdruck gibt später die Kanüle frei, richte ihn auf diesem Handy ein, bevor du startest. Ein aktivierter Pod gehört dauerhaft zu dieser App, dein PDM kann ihn danach nicht mehr steuern.",
+      "priming_title": "Pod wird vorbereitet",
+      "priming_body": "Der Pod wird gekoppelt und füllt seine Mechanik. Halte das Telefon in seiner Nähe.",
+      "attach_title": "Pod jetzt anlegen",
+      "attach_body": "Der Pod ist vorbereitet und wartet. Jetzt kommt er auf den Körper.",
+      "starting_title": "Kanüle wird gesetzt",
+      "starting_body": "Der Pod bekommt seinen Zeitplan und setzt die Kanüle. Nur wenige Sekunden.",
+      "running_title": "Pod läuft",
+      "running_body": "Der Pod gibt jetzt dein Basal ab. Restlaufzeit und Reservoir findest du auf der Pumpenseite.",
+      "failed_title": "Aktivierung abgebrochen",
+      "failed_body": "Du kannst es mit demselben Pod erneut versuchen. Bereits erledigte Schritte werden nicht wiederholt. Oder verwirf den Pod und nimm einen neuen.",
+      "basal_problem": "Das aktive Basalprofil kann der Pod nicht übernehmen.",
+      "start": "Pod suchen und vorbereiten",
+      "attached": "Pod ist angelegt, weiter",
+      "retry": "Erneut versuchen",
+      "discard": "Pod verwerfen",
+      "done": "Fertig",
+      "working": "Bitte warten …",
+      "confirm_reason": "Bestätige das Setzen der Kanüle",
+      "confirm_declined": "Nicht bestätigt. Die Kanüle wurde nicht gesetzt. Der Pod ist unverändert, du kannst es erneut versuchen. Falls auf dem Handy kein Fingerabdruck eingerichtet ist, richte ihn zuerst in den Systemeinstellungen ein.",
+      "attach_resume_title": "Aktivierung fortsetzen",
+      "attach_resume_body": "Der Pod ist bereits angelegt. Die Aktivierung wurde unterbrochen. Beim Weitertippen wird nur nachgeholt, was noch fehlt.",
+      "no_permission": "Insulink braucht die Bluetooth-Berechtigung, um den Pod zu finden. Erteile sie in den Systemeinstellungen und versuche es erneut.",
+      "discard_refused": "Dieser Pod hat die Kanüle bereits im Körper und gibt möglicherweise Insulin ab. Nicht verwerfen. Beende ihn zuerst auf der Pumpenseite, das deaktiviert ihn sicher.",
+      "stop_title": "Vorgang abbrechen?",
+      "stop_clean": "Es wurde noch kein Pod angesprochen. Der Abbruch verändert nichts, du kannst jederzeit neu suchen.",
+      "stop_started": "Der Pod ist bereits gekoppelt. Was schon passiert ist, lässt sich nicht rückgängig machen, aber es geht nichts verloren: Insulink merkt sich den Stand und du kannst hier später genau dort weitermachen.",
+      "stop_keep": "Weitersuchen",
+      "stop_confirm": "Abbrechen",
+      "stop": "Vorgang abbrechen",
+      "stopping": "Wird abgebrochen …",
+      "attach_step_1": "Stelle *reinigen* und trocknen lassen.",
+      "attach_step_2": "Beide *Schutzfolien* abziehen.",
+      "attach_step_3": "Pod aufkleben und *fest andrücken*.",
+      "attach_step_4": "Weiter tippen, mit *Fingerabdruck* bestätigen.",
+      "attach_step_5": "Erst dann setzt der Pod die *Kanüle*. Kurz spürbar.",
+      "progress": {
+        "searching": "Suche nach einem Pod in der Nähe …",
+        "found": "Pod gefunden. Wird gekoppelt …",
+        "connecting": "Verbindung zum Pod wird aufgebaut …",
+        "got_version": "Pod erkannt, Daten werden gelesen …",
+        "identity_set": "Pod ist mit Insulink verbunden",
+        "activation_alert_set": "Sicherheitsalarme gesetzt",
+        "priming": "Pod füllt seine Mechanik. Das dauert etwa eine Minute …",
+        "primed": "Pod ist gefüllt und bereit",
+        "basal_set": "Basalplan an den Pod gesendet",
+        "lifecycle_alerts_set": "Ablauf- und Erinnerungsalarme gesetzt",
+        "inserting_cannula": "Kanüle wird gesetzt …",
+        "running": "Pod gibt Insulin ab"
+      },
+      "countdown_title": "Kanüle wird gesetzt in",
+      "countdown_body": "Halte still. Der Pod setzt die Kanüle, wenn der Zähler bei null ist."
+    },
+    "life": {
+      "title": "Pod-Laufzeit"
+    },
+    "temp": {
+      "title": "Temporäres Basal",
+      "body": "Ändert die Basalrate für eine begrenzte Zeit, etwa weniger vor dem Sport. Danach läuft dein Zeitplan von selbst weiter.",
+      "percent": "Anteil der geplanten Rate",
+      "duration": "Dauer",
+      "duration_value": "# Std # Min",
+      "summary": "Die Pumpe gibt # E/Std ab",
+      "summary_stop": "Die Pumpe gibt in dieser Zeit kein Basal ab",
+      "apply": "Temporäres Basal starten",
+      "set": "Temporäres Basal",
+      "running": "Temporär # E/Std beenden",
+      "active": "Temporär",
+      "end": {
+        "title": "Temporäres Basal beenden?",
+        "body": "Der Pod läuft dann wieder auf deinem Basalprogramm statt auf # E/h.",
+        "confirm": "Beenden"
+      }
+    },
+    "type": {
+      "dash": "Omnipod DASH"
+    },
+    "manage": "Pod verwalten",
+    "info": {
+      "title": "Pod-Daten"
+    },
+    "resume": {
+      "_": "Abgabe fortsetzen?",
+      "body": "Der Pod bekommt dein aktives Basalprofil zurück und liefert wieder nach Zeitplan.",
+      "confirm": "Fortsetzen"
+    },
+    "log": {
+      "_": "Abgegebenes Insulin",
+      "empty": "Noch nichts abgegeben.",
+      "dated": "# #",
+      "kind": {
+        "bolus": "Bolus",
+        "prime": "Vorbereitung",
+        "cannula": "Kanüle",
+        "basal": "Basal",
+        "micro_bolus": "Mini-Bolus"
+      },
+      "basal_total": "Basal insgesamt",
+      "bolus_total": "Bolus insgesamt",
+      "total": "Seit Pod-Start",
+      "history": "Verlauf",
+      "hour_span": "# bis #"
+    },
+    "bolus": {
+      "running": "Bolus läuft",
+      "progress": "# von # E",
+      "stop": "Stoppen",
+      "stopped": "Bolus gestoppt. Abgegeben wurden # von # E. Der Eintrag im Abgabeprotokoll wurde korrigiert, deine Mahlzeit noch nicht.",
+      "remaining": "noch #",
+      "sending": "Bolus wird gesendet",
+      "units": "# E",
+      "not_delivered": "Der Bolus wurde nicht abgegeben. In der Mahlzeit ist deshalb kein Insulin eingetragen.",
+      "stop_title": "Bolus stoppen?",
+      "stop_body": "Der Rest der Dosis wird nicht mehr abgegeben. Was bereits geflossen ist, bleibt im Körper.",
+      "running_micro": "Mini-Bolus der Automatik",
+      "queued": "Dein Bolus folgt, sobald er fertig ist.",
+      "queue_too_long": "Die Automatik gibt noch # Sekunden lang einen Mini-Bolus. Versuche es danach noch einmal.",
+      "already_running": "Es läuft noch ein Bolus. Warte, bis er fertig ist.",
+      "link_busy": "Die Pumpe ist gerade anderweitig verbunden. Versuche es gleich noch einmal."
+    },
+    "basal": {
+      "out_of_date": "Dein Basalprofil wurde geändert. Der Pod läuft noch mit dem alten Zeitplan.",
+      "unknown": "Die App kennt den Zeitplan des Pods nicht mehr. Er gibt weiter sein Basal ab. Sende dein Profil, damit beide wieder übereinstimmen.",
+      "send": "Profil an den Pod senden"
+    },
+    "loop": {
+      "title": "Automatische Abgabe",
+      "mode": {
+        "off": "Aus",
+        "engaged": "Aktiv"
+      },
+      "hint": {
+        "off": "Der Pod läuft dein Basalprogramm. Die Automatik rechnet trotzdem mit und protokolliert, was sie abgegeben hätte.",
+        "engaged": "Die Automatik ersetzt dein Basalprogramm alle fünf Minuten durch eine berechnete temporäre Rate."
+      },
+      "no_cycle": "Noch keine Entscheidung berechnet.",
+      "last": "Zuletzt #: # E/h, #",
+      "reason": {
+        "holding_schedule": "auf Kurs",
+        "correcting": "korrigiert",
+        "easing_off": "nimmt zurück",
+        "suspended_low": "gestoppt, Glukose zu niedrig",
+        "suspended_falling": "gestoppt, Glukose fällt",
+        "no_glucose": "keine verwertbaren Sensordaten",
+        "sensor_frozen": "pausiert, Sensorwert eingefroren",
+        "pod_unavailable": "Pod nicht bereit",
+        "limits_invalid": "Grenzwerte unstimmig",
+        "clock_unreliable": "Uhrzeit zurückgestellt",
+        "micro_bolusing": "korrigiert mit Mini-Bolus"
+      },
+      "bound": {
+        "max_rate": "(durch die Ratenobergrenze begrenzt)",
+        "max_iob": "(durch das aktive Insulin begrenzt)",
+        "hypo_headroom": "(durch den Abstand zur Stoppschwelle begrenzt)",
+        "hourly_ceiling": "(durch die Stundengrenze begrenzt)",
+        "reservoir": "(durch den Reservoirstand begrenzt)",
+        "max_micro_bolus": "(durch den größten Mini-Bolus begrenzt)",
+        "micro_bolus_hourly": "(durch die Stundengrenze für Mini-Boli begrenzt)"
+      },
+      "stopped": {
+        "pod_unreachable": "Die Automatik wurde beendet, weil der Pod länger nicht erreichbar war. Der Pod läuft wieder auf deinem Basalprogramm.",
+        "pod_not_delivering": "Die Automatik wurde beendet, weil der Pod nicht mehr abgibt.",
+        "limits_invalid": "Die Automatik wurde beendet, weil die Grenzwerte nicht zusammenpassen."
+      },
+      "blocked": {
+        "no_pod": "Dafür muss ein aktiver Pod verbunden sein.",
+        "no_schedule": "Die App kennt den Zeitplan des Pods nicht. Sende zuerst dein Basalprofil an den Pod.",
+        "limits": "Die Grenzwerte passen nicht zusammen. Prüfe Stoppschwelle und Zielwert im Profil."
+      },
+      "warning": {
+        "title": "Automatische Insulinabgabe",
+        "body": "Die App gibt dann selbstständig Insulin ab, auch während du schläfst. Sie ist kein Medizinprodukt und klinisch nicht geprüft. Miss weiterhin gegen und halte Traubenzucker bereit.",
+        "confirm": "Aktivieren"
+      },
+      "overview": {
+        "off": "Automatische Abgabe aus",
+        "stopped": "Automatische Abgabe beendet",
+        "engaged": "Automatische Abgabe aktiv",
+        "rate": "# E/h"
+      },
+      "auth_reason": "Automatische Insulinabgabe aktivieren",
+      "journal": "Entscheidungen der Automatik",
+      "not_sent": "nicht gesendet",
+      "at_glucose": "bei # mg/dL, # mg/dL pro Minute",
+      "on_board": "# E aktiv",
+      "schedule_was": "Basalprogramm # E/h",
+      "micro_bolus": "# E Mini-Bolus",
+      "micro_bolus_bound": "Mini-Bolus #",
+      "activity": "(Sportmodus #)"
+    },
+    "forget": {
+      "_": "Diesen Pod vergessen?",
+      "body": "Nur für einen Pod, der nicht mehr am Körper ist oder bereits gestoppt hat. Die App verwirft seinen Schlüssel, und ein Pod lässt sich nie erneut koppeln. Gibt dieser noch ab, kann ihn danach nichts mehr stoppen."
+    },
+    "split_bolus": {
+      "title": "Verzögerter Bolus",
+      "remaining": "Noch # E bis #",
+      "cancel": "Abbrechen"
+    }
+  },
+  "google_health": {
+    "label": "Google Health",
+    "connect": "Verbinden",
+    "disconnect": "Trennen",
+    "disconnect_row": "Verbindung trennen",
+    "latest": "Letzte Werte",
+    "disconnect_confirm": "Google Health wirklich trennen? Die zugehörigen Boxen werden dann ausgegraut.",
+    "hint": "Koppelt die Google-Health-App (Health Connect). Deine Wearable-App muss installiert sein und ihre Daten dorthin synchronisieren.",
+    "denied": "Zugriff auf Google Health verweigert.",
+    "unavailable": "Google Health (Health Connect) ist nicht verfügbar.",
+    "resting_hr": "Ruhepuls",
+    "sleep": "Schlaf",
+    "heart_rate": "Herzfrequenz",
+    "respiratory_rate": "Atemfrequenz",
+    "band": {
+      "_": "Fitbit Air",
+      "model": "Modell",
+      "serial": "Seriennummer",
+      "firmware": "Firmware",
+      "battery": "Akku",
+      "charging": "(lädt)",
+      "test": "Vibration testen",
+      "remaining_days": "noch etwa # Tage",
+      "remaining_hours": "noch etwa # Std.",
+      "details": "Armband",
+      "signal": {
+        "good": "Verbindung gut",
+        "medium": "Verbindung mittel",
+        "poor": "Verbindung schlecht"
+      }
+    },
+    "status": {
+      "connected": "Verbunden",
+      "disconnected": "Nicht verbunden",
+      "source": "Daten über Google Health"
+    },
+    "detail": {
+      "empty": "Noch keine Daten. Google Health synchronisieren."
+    },
+    "sleep_stage": {
+      "_": "Schlafphasen",
+      "timeline": "Schlafverlauf",
+      "deep": "Tiefschlaf",
+      "rem": "REM",
+      "light": "Leichtschlaf",
+      "awake": "Wach",
+      "restless": "Unruhe",
+      "short": {
+        "deep": "Tief",
+        "light": "Leicht",
+        "rem": "REM",
+        "awake": "Wach",
+        "restless": "Unruhe"
+      }
+    },
+    "sleep_stats": {
+      "index": "Schlafindex",
+      "time_to_solid": "Zeit bis zum festen Schlaf",
+      "deep": "Fester Schlaf",
+      "interruption": "Unterbrechung",
+      "edit_targets": "Zielbereiche",
+      "min": "Min",
+      "max": "Max",
+      "save": "Speichern"
+    },
+    "sleep_page": {
+      "slept": "Geschlafen",
+      "average_per_night": "Ø # pro Nacht",
+      "index": "Index",
+      "index_semantics": "Schlafindex # von 100",
+      "all_in_target": "alle im Zielbereich",
+      "target_range": "Zielbereich",
+      "trend": "Entwicklung",
+      "average": "Durchschnitt #",
+      "history": "Verlauf",
+      "show_more": "Mehr anzeigen",
+      "previous_night": "Vorherige Nacht",
+      "next_night": "Nächste Nacht",
+      "fell_asleep": "Eingeschlafen #",
+      "woke_up": "Aufgewacht #",
+      "no_vitals": "Keine Glukose- oder Pulsdaten für diese Nacht"
+    },
+    "hr_min": "Min",
+    "hr_max": "Max",
+    "hr_avg": "Ø Tag",
+    "hr_highlight": "über # bpm hervorgehoben",
+    "hr_now": "Aktuell",
+    "hr_zones": {
+      "title": "Pulszonen",
+      "elevated": "Erhöht ab",
+      "high": "Hoch ab",
+      "note": "Ab „Erhöht ab“ hebt das Puls-Diagramm die Werte violett hervor.",
+      "save": "Speichern"
+    },
+    "access": {
+      "denied": "Health Connect gibt nicht mehr alles frei, was Insulink liest. Schlaf und Puls bleiben stehen, bis du es wieder erlaubst.",
+      "background": "Erlaube den Zugriff im Hintergrund, damit die letzte Nacht auch bei geschlossenem Insulink ankommt.",
+      "allow": "Erlauben"
+    }
+  },
+  "connections": {
+    "label": "Verbindungen",
+    "not_paired": "Nicht gekoppelt",
+    "not_connected": "Nicht verbunden",
+    "band": "Fitbit Air",
+    "all_connected": "Alles verbunden",
+    "active_count": "# von ## Verbindungen aktiv",
+    "attention_one": "1 Verbindung braucht Aufmerksamkeit",
+    "attention_many": "# Verbindungen brauchen Aufmerksamkeit",
+    "history": {
+      "sensors": "Sensor-Verlauf",
+      "pumps": "Pumpen-Verlauf",
+      "empty": "Noch keine Geräte gespeichert.",
+      "failed": "Verlauf konnte nicht geladen werden.",
+      "range": "# bis ##",
+      "code": "Code #",
+      "code_label": "Sensorcode",
+      "active_since": "Aktiv seit #",
+      "of_days": "von # d",
+      "worn_label": "getragen",
+      "early": "früh entfernt",
+      "earlier_sensors": "Frühere Sensoren",
+      "earlier_pumps": "Frühere Pods",
+      "pair_again": "Erneut koppeln"
+    },
+    "status": {
+      "title": "Empfang",
+      "window": "Letzte # Stunden",
+      "last_contact": "vor #",
+      "never": "noch kein Kontakt",
+      "not_set_up": "nicht eingerichtet",
+      "received": "Empfangen",
+      "no_reception": "Kein Empfang",
+      "axis_start": "vor # h",
+      "slice_covered": "# bis ##, Daten empfangen",
+      "slice_gap": "# bis ##, keine Daten"
+    }
+  },
+  "inventory": {
+    "label": "Inventar",
+    "calendar": "Kalender",
+    "add": "Hinzufügen",
+    "name": "Name",
+    "stock": "Aktueller Bestand",
+    "base_stock": "Grundbestand",
+    "stock_of": "# von ## Stück",
+    "set_stock": "Bestand setzen",
+    "days_per_unit": "Wie lange hält eine Einheit? (Tage)",
+    "type": "Typ",
+    "type_sensor": "Sensor",
+    "type_pump": "Pumpe",
+    "type_other": "Anderes",
+    "brand": "Sensor-Typ",
+    "brand_libre": "FreeStyle Libre 3",
+    "brand_dexcom": "Dexcom G7",
+    "brand_other": "Anderer",
+    "deliveries": "Lieferungen",
+    "no_deliveries": "Noch keine Lieferungen geplant",
+    "quantity": "Menge",
+    "delivery": "Lieferung",
+    "date": "Datum",
+    "save": "Speichern",
+    "units": "# Stück",
+    "runs_out": "Reicht bis #",
+    "days_left": "noch # Tage",
+    "decrease": "Bestand verringern",
+    "increase": "Bestand erhöhen",
+    "edit_title": "Artikel bearbeiten",
+    "add_title": "Artikel hinzufügen",
+    "add_delivery": "Lieferung hinzufügen",
+    "remove_delivery": "Lieferung entfernen",
+    "confirm_delivery": "Lieferung bestätigen",
+    "delivery_due": "Fällig, bei Ankunft bestätigen",
+    "delivery_due_hint": "Lieferung fällig. Zum Bestätigen tippen.",
+    "confirm": "Bestätigen",
+    "delete": "Artikel löschen",
+    "runs_out_never": "Reicht dauerhaft",
+    "surplus": "Überschuss vor Lieferung: #",
+    "shortage_warning": "Engpass vor der nächsten Lieferung",
+    "low_warning": "Vorrat wird knapp",
+    "no_events": "Keine Events an diesem Tag",
+    "empty": "Noch kein Zubehör erfasst",
+    "delete_confirm": "Diesen Eintrag wirklich löschen?",
+    "event_delivery": "Lieferung",
+    "event_run_out": "Vorrat aufgebraucht",
+    "pump_brand_omnipod_dash": "Omnipod DASH",
+    "pump_brand_other": "Andere"
+  },
+  "nutrition": {
+    "label": "Ernährung",
+    "today": "Heute",
+    "settings": "Ziele",
+    "carbs_goal": "Kohlenhydrat-Ziel",
+    "protein_goal": "Eiweiß-Ziel",
+    "stats": {
+      "carbs": "Kohlenhydrate",
+      "protein": "Eiweiß",
+      "fat": "Fett",
+      "kcal": "Kalorien",
+      "bolus": "Bolus",
+      "meals": "Mahlzeiten"
+    },
+    "hydration": {
+      "_": "Trinken",
+      "settings": "Einstellungen",
+      "log": "Heute getrunken",
+      "log_empty": "Heute noch nichts getrunken",
+      "goal_title": "Tagesziel",
+      "free": "Frei",
+      "of": "von #",
+      "free_title": "Menge eingeben",
+      "free_hint": "z. B. 300",
+      "add": "Hinzufügen"
+    },
+    "food": {
+      "_": "Produkte",
+      "empty": "Barcode scannen, um ein Produkt hinzuzufügen",
+      "delete_confirm": "Dieses Produkt löschen?",
+      "remove": "Produkt entfernen",
+      "scan_hint": "Produkt-Barcode in den Rahmen halten",
+      "search_hint": "Produktdatenbank durchsuchen…",
+      "search_start": "Mindestens 2 Zeichen eingeben",
+      "search_none": "Keine Produkte gefunden",
+      "name": "Name",
+      "brand": "Marke",
+      "serving_size": "Portionsgröße",
+      "serving_label": "Portionsbeschreibung",
+      "per_100": "pro 100 #",
+      "add_title": "Produkt anlegen",
+      "edit_title": "Produkt bearbeiten",
+      "nutrients": "Nährwerte",
+      "carbs_long": "Kohlenhydrate",
+      "energy": "Energie",
+      "carbs": "KH",
+      "fat": "Fett",
+      "protein": "Eiweiß",
+      "kcal": "kcal",
+      "show_more": "Mehr anzeigen",
+      "all": "Alle Produkte",
+      "action": {
+        "create": "Produkt anlegen",
+        "search": "In der Produktdatenbank suchen",
+        "scan": "Barcode scannen"
+      }
+    },
+    "meals": {
+      "_": "Mahlzeiten",
+      "empty": "Noch keine Mahlzeiten",
+      "empty_hint": "Sie erscheinen hier, sobald du einen Bolus abgibst.",
+      "products": "Produkte",
+      "products_count": "# Produkte",
+      "products_count_one": "1 Produkt",
+      "title": "Mahlzeit",
+      "glucose": "Glukose",
+      "bolus_value": "# E Bolus",
+      "show_more": "Mehr anzeigen",
+      "delete": "Mahlzeit löschen",
+      "delete_confirm": "Diese Mahlzeit löschen?",
+      "photo_failed": "Das Foto konnte nicht geladen werden."
+    }
+  },
+  "sport": {
+    "label": "Sport",
+    "today": "Heute",
+    "layout": {
+      "title": "Boxen anpassen",
+      "subtitle": "Boxen ein-/ausblenden und anordnen",
+      "hint": "Wähle, welche Boxen unter „Heute“ erscheinen, und ziehe sie in deine gewünschte Reihenfolge.",
+      "search": "Boxen suchen"
+    },
+    "copy": "Kopieren",
+    "copy_suffix": " (Kopie)",
+    "activities": {
+      "_": "Aktivitäten",
+      "empty": "Noch keine Aktivitäten aufgezeichnet."
+    },
+    "activity": {
+      "steps": "Schritte",
+      "distance": "Distanz",
+      "calories": "Kalorien",
+      "settings": "Aktivität",
+      "stride": "Schrittlänge",
+      "height": "Körpergröße",
+      "estimate_note": "Distanz und Kalorien sind Schätzungen aus deinen Schritten.",
+      "height_note": "Die Körpergröße wird für die BMI-Berechnung verwendet.",
+      "permission": "Bewegungsberechtigung fehlt. Schritte können nicht gezählt werden.",
+      "detail": {
+        "empty": "Noch keine Aktivitätsdaten. Synchronisiere Google Health.",
+        "latest": "Zuletzt",
+        "average": "Ø / Tag",
+        "total": "Gesamt"
+      }
+    },
+    "weight": {
+      "_": "Gewicht",
+      "empty": "Noch kein Gewicht erfasst",
+      "add": "Gewicht eintragen",
+      "edit": "Gewicht bearbeiten",
+      "time": "Zeitpunkt",
+      "current": "Aktuell",
+      "history": "Verlauf",
+      "bmi": "BMI",
+      "delta": "# kg",
+      "delete_confirm": "Diesen Gewichtseintrag löschen?",
+      "min": "Min",
+      "avg": "Ø",
+      "max": "Max"
+    },
+    "exercises": {
+      "_": "Übungen",
+      "add": "Übung anlegen",
+      "edit": "Übung bearbeiten",
+      "name": "Name",
+      "empty": "Noch keine Übungen. Lege deine erste an.",
+      "delete_confirm": "Diese Übung wirklich löschen?",
+      "kind": {
+        "reps": "Wiederholungen",
+        "weighted": "Gewicht",
+        "timed": "Zeit"
+      },
+      "rename": "Übung umbenennen"
+    },
+    "routines": {
+      "_": "Routinen",
+      "new": "Neue Routine",
+      "edit": "Routine bearbeiten",
+      "name": "Name",
+      "count": "# Übungen",
+      "start": "Routine starten",
+      "item_summary": "# Sätze × ##, ### s Pause",
+      "item_summary_one": "# Satz × ##, ### s Pause",
+      "remove_item": "Übung entfernen",
+      "add_exercise": "Übung hinzufügen",
+      "no_items": "Noch keine Übungen in dieser Routine.",
+      "delete_confirm": "Diese Routine wirklich löschen?",
+      "item_delete_confirm": "Diese Übung aus der Routine entfernen?",
+      "targets": "Ziele",
+      "sets": "Sätze",
+      "reps": "Wiederholungen",
+      "seconds": "Sekunden",
+      "weight": "Gewicht",
+      "rest": "Pause",
+      "est_duration": "ca. #"
+    },
+    "workout": {
+      "exercise": "Übung",
+      "set": "Satz",
+      "target_time": "Ziel: # s",
+      "complete_set": "Satz fertig",
+      "finish": "Beenden",
+      "finish_confirm": "Training wirklich beenden?",
+      "rest": "Pause",
+      "next": "Als nächstes:",
+      "skip_rest": "Pause überspringen",
+      "achieved_reps": "Geschaffte Wiederholungen",
+      "target_reps": "Ziel: # Wdh.",
+      "total": "Gesamt:",
+      "pause": "Pausieren",
+      "resume": "Fortsetzen",
+      "paused": "Pausiert",
+      "extend": "+60 Sek.",
+      "continue": "Weiter",
+      "previous_set": "Vorheriger Satz",
+      "last_time": "Letztes Mal: #",
+      "resume_active": "Laufendes Workout fortsetzen",
+      "ended_elsewhere": "Dieses Training wurde auf einem anderen Gerät beendet.",
+      "ended_elsewhere_confirm": "Verstanden",
+      "free": "Freies Training",
+      "add_exercise": "Übung hinzufügen",
+      "no_exercise": "Noch keine Übung gewählt. Füge deine erste hinzu, sie gilt nur für dieses Training.",
+      "eta": "Ende ~#",
+      "next_exercise": "Nächste Übung",
+      "pick_next": "Was kommt als nächstes?",
+      "skip_exercise": "Übung überspringen",
+      "swap_exercise": "Übung tauschen",
+      "planned_sets": "# Sätze",
+      "sets_up": "Mehr Sätze",
+      "sets_down": "Weniger Sätze",
+      "queue_exercise": "Übung vormerken"
+    },
+    "summary": {
+      "_": "Zusammenfassung",
+      "vs_previous": "Leistung",
+      "first_time": "Erstes Training dieser Routine",
+      "exercises": "Übungen",
+      "done": "Fertig"
+    },
+    "health": {
+      "import": "Aus Google Health importieren",
+      "note": "Synchronisiert die letzten ~90 Tage aus Google Health: Schritte, Distanz und Kalorien pro Tag sowie dein Gewicht.",
+      "imported": "Aus Google Health importiert",
+      "denied": "Zugriff auf Google Health verweigert",
+      "unavailable": "Google Health (Health Connect) ist nicht verfügbar",
+      "subtitle": "Letzte ~90 Tage synchronisieren"
+    },
+    "range": {
+      "d7": "7 T",
+      "d30": "30 T",
+      "d90": "90 T",
+      "d365": "1 J",
+      "all": "Alle",
+      "pick": "Zeitraum wählen"
+    },
+    "logbook": {
+      "_": "Logbuch",
+      "empty": "Noch keine durchgeführten Routinen.",
+      "deleted_routine": "Gelöschte Routine",
+      "sets": "# Sätze",
+      "duration": "Dauer",
+      "rest": "Pause",
+      "set_n": "Satz #",
+      "resume": "Training fortsetzen",
+      "delete_confirm": "Dieses Protokoll wirklich löschen?",
+      "edit_set": "Satz bearbeiten",
+      "add_set": "Satz hinzufügen",
+      "delete_set": "Satz löschen",
+      "delete_set_confirm": "Diesen Satz wirklich löschen?"
+    },
+    "calendar": {
+      "_": "Kalender",
+      "routine": "Routine",
+      "training": "Training",
+      "empty": "Keine Aktivitäten an diesem Tag."
+    },
+    "trainings": {
+      "_": "Trainings",
+      "walk": "Gehen",
+      "jog": "Joggen",
+      "bike": "Radfahren",
+      "change_type": "Typ ändern",
+      "duration": "Dauer",
+      "distance": "Strecke",
+      "speed": "Tempo",
+      "stop": "Training beenden",
+      "stop_action": "Beenden",
+      "back": "Zurück",
+      "stop_confirm": "Training wirklich beenden?",
+      "pause": "Pausieren",
+      "resume": "Fortsetzen",
+      "paused": "Pausiert",
+      "resume_active": "Laufendes Training fortsetzen",
+      "start": "Start",
+      "end": "Ende",
+      "avg_speed": "Ø-Tempo",
+      "delete_confirm": "Dieses Training wirklich löschen?",
+      "no_route": "Keine Route aufgezeichnet",
+      "zoom_in": "Vergrößern",
+      "zoom_out": "Verkleinern",
+      "reset_view": "Ansicht zurücksetzen",
+      "metrics": "Zeitlicher Verlauf",
+      "no_metrics": "Keine Glukose-, Herzfrequenz- oder Tempodaten",
+      "glucose": "Glukose",
+      "heart_rate": "Herzfrequenz",
+      "splits": "Tempo pro Kilometer",
+      "km_label": "km #",
+      "location_denied": "Standortberechtigung fehlt. Training kann nicht aufgezeichnet werden.",
+      "detected": "automatisch",
+      "detected_prompt": "Training erkannt. Stimmt das?",
+      "show_more": "Mehr anzeigen",
+      "all": "Alle Trainings",
+      "empty": "Noch keine Trainings"
+    },
+    "detect_notification": {
+      "title": "Training erkannt",
+      "body": "# · # Min. Bestätigen?",
+      "confirm": "Bestätigen",
+      "reject": "Verwerfen",
+      "switch": {
+        "walk": "War Gehen",
+        "bike": "War Radfahren"
+      }
+    },
+    "goals": {
+      "_": "Ziele",
+      "steps": "Schrittziel",
+      "distance": "Streckenziel",
+      "calories": "Kalorienziel",
+      "weight": "Gewichtsziel",
+      "note": "Jede Box füllt sich, je näher du dem Tagesziel kommst. Das Gewichtsziel erscheint als Linie im Gewichtsdiagramm."
+    },
+    "stats": {
+      "title": "Übungsstatistiken",
+      "per_exercise": "Pro Übung",
+      "total_sessions": "Einheiten",
+      "total_sets": "Sätze",
+      "total_reps": "Wiederholungen",
+      "best": "Bestwert",
+      "progression": "Verlauf",
+      "not_enough_data": "Noch zu wenige Einheiten für einen Trend.",
+      "empty": "Noch keine abgeschlossenen Workouts.",
+      "card_subtitle": "# Sätze, zuletzt ##",
+      "reps": "# Wdh.",
+      "seconds": "# s",
+      "kg": "kg",
+      "sort_last": "Zuletzt gemacht",
+      "sort_name": "Name",
+      "sort_sets": "Meiste Sätze",
+      "sort_best": "Bestes Ergebnis",
+      "chart_frequency": "Workouts pro Woche",
+      "chart_comparison": "Routinen im Vergleich",
+      "comparison_empty": "Führe eine Routine mindestens zweimal durch, um die Durchgänge zu vergleichen.",
+      "total_time": "Trainingszeit",
+      "min": "min"
+    }
+  },
+  "profile": {
+    "server": {
+      "online": "mit dem Server verbunden",
+      "offline": "keine Verbindung zum Server"
+    },
+    "label": "Profil",
+    "sport_goals": "Sportziele",
+    "nutrition_goals": "Ernährungsziele",
+    "sleep": "Schlaf",
+    "account": {
+      "_": "Konto",
+      "name": "Name",
+      "save": "Speichern",
+      "rename": "Name ändern",
+      "clear": "Leeren",
+      "logout": "Abmelden",
+      "logout_confirm": "Möchtest du dich wirklich abmelden?",
+      "change_password": "Passwort ändern",
+      "current_password": "Aktuelles Passwort",
+      "new_password": "Neues Passwort",
+      "password_changed": "Dein Passwort wurde geändert.",
+      "password_error": "Passwort konnte nicht geändert werden. Prüfe dein aktuelles Passwort.",
+      "show_password": "Passwort anzeigen",
+      "logout_keeps_pod": "Ein gekoppelter Pod bleibt erhalten. Er gehört zum Gerät, nicht zum Konto, und läuft weiter, bis du ihn deaktivierst.",
+      "guest_title": "Ohne Konto",
+      "guest_body": "Deine Daten bleiben auf diesem Gerät.",
+      "sign_in": "Anmelden oder registrieren",
+      "password_short": "Das neue Passwort muss mindestens 10 Zeichen lang sein.",
+      "delete": "Konto löschen",
+      "delete_button": "Löschen",
+      "delete_confirm": "Dein Konto und alle Daten darauf werden endgültig gelöscht. Ein Pod am Körper bleibt verbunden und muss weiterhin deaktiviert werden. Gib zur Bestätigung dein Passwort ein.",
+      "delete_error": "Konto konnte nicht gelöscht werden. Prüfe dein Passwort."
+    },
+    "language": {
+      "_": "Sprache",
+      "de": "Deutsch",
+      "en": "English"
+    },
+    "theme": {
+      "_": "Darstellung",
+      "light": "Hell",
+      "dark": "Dunkel"
+    },
+    "glucose": {
+      "compression_hint": "Liegst du nachts oder tagsüber im Liegen auf dem Sensor, misst er zu tief, bis du dich umdrehst. Solche Einbrüche erkennt die App im Nachhinein am Puls und an der schnellen Erholung. Sie werden im Graphen markiert und in Zeit im Zielbereich und Analyse nicht mitgezählt. Alarme und Loop sehen immer die echten Werte.",
+      "_": "Glukose",
+      "target": "Zielbereich",
+      "alarms_low": "Niedrige Alarme",
+      "alarms_high": "Hohe Alarme",
+      "target_low": "Unteres Ziel",
+      "target_high": "Oberes Ziel",
+      "urgent_low": "Dringend niedrig",
+      "low": "Niedrig",
+      "high": "Hoch",
+      "urgent_high": "Dringend hoch",
+      "edit_hint": "Zum Anpassen tippen",
+      "test_alarm": "Alarm testen"
+    },
+    "unit": {
+      "_": "Einheit",
+      "mgdl": "mg/dL",
+      "mmol": "mmol/L"
+    },
+    "body": {
+      "_": "Körpermaße",
+      "note": "Die Schrittlänge schätzt die Distanz aus deinen Schritten; die Körpergröße berechnet den BMI auf der Gewichtsseite."
+    },
+    "notification": {
+      "_": "Benachrichtigungen",
+      "description": "Benachrichtigungen erhalten"
+    },
+    "live": {
+      "description": "Zuckerwert in der laufenden Benachrichtigung anzeigen"
+    },
+    "lockscreen": {
+      "description": "Benachrichtigung auf dem Sperrbildschirm anzeigen"
+    },
+    "connection": {
+      "description": "Warnen, wenn 15 min kein Wert kommt"
+    },
+    "expiry": {
+      "description": "Warnen, wenn der Sensor bald abläuft"
+    },
+    "halftime": {
+      "description": "Erinnern, wenn der Sensor halb aufgebraucht ist"
+    },
+    "training": {
+      "description": "Benachrichtigen, wenn ein Training erkannt wurde"
+    },
+    "advisory": {
+      "description": "Vorwarnen und Gegenmaßnahme vorschlagen"
+    },
+    "alarmsound": {
+      "description": "Alarmton bei hohem/niedrigem Zucker abspielen"
+    },
+    "alarmtone": {
+      "_": "Alarmtöne",
+      "description": "Tippe einen Stil an, um ihn zu hören. „Aus“ schaltet nur diesen einen Alarm stumm.",
+      "meaning_low": "Fallende Töne: niedrig",
+      "meaning_high": "Steigende Töne: hoch",
+      "meaning_urgent": "Drei Motive statt zwei: dringend",
+      "slot": {
+        "low_warning": "Niedriger Zucker",
+        "low_urgent": "Dringend niedriger Zucker",
+        "high_warning": "Hoher Zucker",
+        "high_urgent": "Dringend hoher Zucker",
+        "advisory_low": "Vorwarnung niedrig",
+        "advisory_high": "Vorwarnung hoch"
+      },
+      "tone": {
+        "classic": "Lang",
+        "short": "Kurz",
+        "ping": "Ping",
+        "off": "Aus"
+      }
+    },
+    "silent": {
+      "_": "Stummschaltung",
+      "description": "Alarme stummschalten",
+      "auth_reason": "Bestätige, um die Stummschaltung zu aktivieren",
+      "warning": {
+        "title": "Stummschaltung aktivieren?",
+        "body": "Bei aktiver Stummschaltung erhältst du KEINE Alarme, auch nicht bei gefährlich niedrigem oder hohem Blutzucker. Eine Unterzuckerung kann unbemerkt bleiben und lebensbedrohlich werden. Aktiviere sie nur, wenn du deine Werte anderweitig im Blick behältst.",
+        "confirm": "Aktivieren"
+      },
+      "mode": {
+        "off": "Aus",
+        "tones": "Nur Töne",
+        "all": "Alles"
+      }
+    },
+    "battery": {
+      "_": "Akkusparmodus",
+      "description": "Hintergrundaufgaben zurückfahren, um Akku zu sparen. Glukosemessung und Alarme laufen in jeder Stufe unverändert weiter.",
+      "mode": {
+        "off": "Aus",
+        "saving": "Sparsam",
+        "extreme": "Extrem",
+        "off_hint": "Alle Hintergrundaufgaben laufen normal.",
+        "saving_hint": "Automatische Trainingserkennung (GPS und Bewegungserkennung) ist aus, die Pulsabfrage läuft seltener. Ein selbst gestartetes Training zeichnet weiterhin vollständig auf.",
+        "extreme_hint": "Zusätzlich zu „Sparsam\": kein Live-Puls vom Band und keine Glukoseprognose. Es läuft nur noch die Sensormessung mit ihren Alarmen."
+      },
+      "auth_reason": "Bestätige, um den Akkusparmodus zu aktivieren"
+    },
+    "security": {
+      "_": "Fingerabdruck",
+      "description": "Lege fest, welche Aktionen den Fingerabdruck deines Geräts verlangen. Wo kein Fingerabdruck hinterlegt ist, springt die Geräte-PIN ein, außer beim Bolus und bei der Kanüle.",
+      "action": {
+        "app_entry": "App öffnen",
+        "bolus": "Bolus bestätigen",
+        "cannula": "Kanüle setzen",
+        "loop": "Automatik einschalten",
+        "pump": "Pod deaktivieren oder verwerfen",
+        "sensor": "Sensor vergessen",
+        "silent": "Alles stummschalten",
+        "battery": "Akkusparmodus einschalten"
+      },
+      "lock": {
+        "title": "Insulink ist gesperrt",
+        "unlock": "Entsperren",
+        "reason": "Bestätige, um Insulink zu öffnen"
+      }
+    },
+    "duration": {
+      "_": "Dauer",
+      "h2": "2 Std.",
+      "h8": "8 Std.",
+      "permanent": "Dauerhaft"
+    },
+    "developer": {
+      "_": "Entwickler",
+      "description": "Entwicklermodus aktivieren"
+    },
+    "version": "Version #",
+    "bolus": {
+      "_": "Bolus",
+      "correction": {
+        "_": "Korrekturfaktor",
+        "value": "1 E / # mg/dL"
+      },
+      "carb": {
+        "_": "Mahlzeitenfaktor",
+        "value": "1 E / # g"
+      },
+      "max": {
+        "_": "Maximaler Bolus",
+        "value": "max. # E"
+      },
+      "duration": {
+        "_": "Insulindauer",
+        "value": "# h"
+      },
+      "schedule": {
+        "hint": "Über die Balken ziehen, um eine Stunde einzustellen, oder eine antippen und die Tasten nutzen. Bolusrechner und Automatik nehmen den Wert der Stunde, in der sie dosieren.",
+        "apply_all": "Diesen Wert den ganzen Tag nutzen",
+        "varies": "Ändert sich über den Tag, # bis #"
+      }
+    },
+    "basal": {
+      "_": "Basalrate",
+      "total": "# E / Tag",
+      "generate": "Kurve automatisch erzeugen",
+      "daily_total": "Tagesmenge",
+      "apply": "Anwenden",
+      "add_peak": "Maximum hinzufügen",
+      "peak_hour": "Stunde des Maximums",
+      "name": "Profilname",
+      "add_profile": "Profil hinzufügen",
+      "new_title": "Neues Basalprofil",
+      "delete_title": "Profil löschen?",
+      "save": "Speichern",
+      "discard": "Verwerfen",
+      "unsaved": "Änderungen speichern?"
+    },
+    "search": {
+      "_": "Einstellungen suchen",
+      "empty": "Keine Einstellung gefunden",
+      "glucose": "glukose zucker einheit zielbereich grenzwerte alarm mmol mgdl kompression schlaf nacht filter",
+      "bolus": "bolus insulin korrektur kohlenhydrate faktor maximum maximaler grenze dauer wirkdauer aktives",
+      "basal": "basalrate basal profil kurve omnipod pod insulin stunde",
+      "body": "körpermaße schrittlänge körpergröße größe bmi gewicht schritte distanz",
+      "notification": "benachrichtigung mitteilung ton alarm verbindung live glukose ablauf halbzeit halbwertszeit sensor training pod pumpe insulin restmenge fitbit armband vibration akku",
+      "alarmtone": "alarmton ton töne klang melodie klingelton kurz niedrig hoch dringend vorwarnung aus stumm lautlos",
+      "silent": "stumm lautlos ruhe stören nicht dnd ton töne vibration",
+      "developer": "entwickler debug logs erweitert protokoll",
+      "prediction": "vorhersage prognose forecast zukunft trend verlauf minuten",
+      "sport_goals": "sport ziele tagesziele schritte strecke kalorien",
+      "nutrition_goals": "ernährung ziele tagesziele kohlenhydrate eiweiß protein wasser trinken",
+      "hr_zones": "puls pulszonen herzfrequenz zonen bpm erhöht hoch grün orange rot",
+      "sleep": "schlaf schlafqualität tiefschlaf einschlafen unterbrechung schlafindex zielbereich",
+      "battery": "akku batterie energie sparen strom stromsparen gps ortung standort erkennung laufzeit",
+      "loop": "automatische abgabe automatik loop closed loop insulin",
+      "security": "fingerabdruck biometrie biometrisch sperre sperren pin sicherheit entsperren gesichert app start",
+      "backup": "backup sicherung datensicherung export speichern daten datei herunterladen wiederherstellen archiv kopie",
+      "share": "teilen link freigabe familie eltern partner zugriff follower blutzucker zeigen",
+      "activity_mode": "sport sportmodus training ausdauer kraft kraftsport laufen radfahren gehen routine workout basal zielwert",
+      "appearance": "sprache deutsch englisch flagge design darstellung hell dunkel farbe modus erscheinungsbild",
+      "night": "nacht nachtmodus schlaf puls armband vibration partner",
+      "suggestions": "vorschlag analyse wöchentlich prüfen basal faktor empfehlung"
+    },
+    "prediction": {
+      "_": "Vorhersage",
+      "description": "Blutzuckervorhersage anzeigen",
+      "band": "Unsicherheitsbereich anzeigen",
+      "min_30": "30 Minuten",
+      "min_60": "60 Minuten"
+    },
+    "pod_expiry": {
+      "description": "Warnen, wenn der Pod bald abläuft",
+      "threshold": {
+        "_": "Vorlaufzeit vor Pod-Ablauf",
+        "value": "# h vorher"
+      }
+    },
+    "pod_insulin": {
+      "description": "Warnen, wenn der Pod wenig Insulin hat",
+      "threshold": {
+        "_": "Restmenge im Pod",
+        "value": "unter # E"
+      }
+    },
+    "pod_bolus_beep": {
+      "description": "Der Pod piept, wenn ein Bolus fertig abgegeben ist."
+    },
+    "loop": {
+      "_": "Automatische Abgabe",
+      "description": "Grenzen, innerhalb derer die Automatik Insulin abgeben darf.",
+      "suspend_below": {
+        "_": "Abgabe stoppen unter",
+        "value": "# mg/dL"
+      },
+      "max_rate": {
+        "_": "Höchste Basalrate",
+        "value": "# E/h"
+      },
+      "max_iob": {
+        "_": "Höchstes aktives Insulin",
+        "value": "# E"
+      },
+      "micro_bolus": {
+        "_": "Mini-Boli",
+        "description": "Gibt einen Teil des fehlenden Insulins sofort, statt es über eine temporäre Rate zu verteilen. Schneller bei steigendem Zucker, aber ein abgegebener Bolus lässt sich nicht zurücknehmen. Alle Grenzen oben gelten weiterhin.",
+        "enabled": "Mini-Boli erlauben",
+        "only_rising": "Nur bei steigender Glukose",
+        "max_units": {
+          "_": "Größter einzelner Mini-Bolus",
+          "value": "# E"
+        },
+        "share": {
+          "_": "Anteil des fehlenden Insulins",
+          "value": "# %"
+        },
+        "from": {
+          "_": "Mini-Boli ab",
+          "value": "# mg/dL"
+        },
+        "every": {
+          "_": "Höchstens alle",
+          "value": "# min"
+        },
+        "max_per_hour": {
+          "_": "Automatisches Insulin pro Stunde höchstens",
+          "value": "# E"
+        },
+        "pause_after_low": {
+          "_": "Pause nach niedrigem Wert",
+          "value": "# min"
+        },
+        "queue": {
+          "_": "Manuellen Bolus höchstens zurückstellen",
+          "value": "# s"
+        }
+      }
+    },
+    "pod_temp_basal_beep": {
+      "description": "Ton bei manuellem temporärem Basal"
+    },
+    "tuning": {
+      "_": "Basal-Vorschlag",
+      "description": "Wertet die gespeicherte Glukose der letzten 30 Tage aus. Was Essen und Bolusinsulin in einer Stunde bewirkt haben, wird herausgerechnet, deshalb zählen auch normale Tage und nicht nur ruhige Nächte.",
+      "not_enough": "Nicht genug auswertbare Stunden in den letzten 30 Tagen. Warte, bis mehr Glukose aufgezeichnet ist, und versuch es dann nochmal.",
+      "generate": "Vorschlag berechnen",
+      "no_change": "Nichts zu ändern, kein neues Profil angelegt. Dein Profil passt zu diesen Stunden.",
+      "profile_name": "Vorschlag # Tage, #",
+      "factors": {
+        "_": "Faktor-Vorschlag",
+        "description": "Wertet deine erfassten Dosen der letzten 30 Tage gegen die gespeicherte Glukose aus. Anderes Insulin, anderes Essen und die Automatik werden aus jedem Fenster herausgerechnet, statt es auszuschließen.",
+        "apply": "Übernehmen",
+        "samples": "aus # Dosen",
+        "no_change": "Nichts zu ändern. Deine Faktoren passen zu diesen Dosen.",
+        "missing": {
+          "correction": "Korrekturfaktor: dafür braucht es entweder Korrekturen ohne Essen, oder Mahlzeiten, bei denen der Bolus nicht immer exakt den Kohlenhydraten folgt. Wenn jede Dosis genau Gramm durch Faktor ist, lassen sich Essen und Insulin nicht auseinanderhalten.",
+          "carb": "Mahlzeitenfaktor: dafür braucht es mindestens fünf erfasste Mahlzeiten mit Bolus, jeweils mit aufgezeichneter Glukose über die Stunden danach.",
+          "duration": "Insulindauer: dafür braucht es nach einer Dosis eine ruhige Strecke, ohne weiteres Essen, bis die Glukose aufhört zu fallen."
+        },
+        "samples_inferred": "aus # Mahlzeiten erschlossen, nicht direkt gemessen"
+      },
+      "since_change": "Dein Basalprofil wurde kürzlich geändert. Der Vorschlag rechnet nur mit Stunden, in denen das laufende Profil auch lief, er braucht also erst ein paar Tage damit.",
+      "period": {
+        "night": "Nacht, 00:00 bis 06:00",
+        "morning": "Morgen, 06:00 bis 11:00",
+        "midday": "Mittag, 11:00 bis 17:00",
+        "evening": "Abend, 17:00 bis 24:00"
+      }
+    },
+    "share": {
+      "_": "Blutzucker teilen",
+      "intro": "Wer einen Link hat, sieht deinen aktuellen Blutzucker und die letzten 24 Stunden, sonst nichts. Ohne Anmeldung, auch als App auf dem Startbildschirm. Lösche einen Link, um ihn zu widerrufen.",
+      "name_hint": "Für wen, z. B. Mama",
+      "create": "Erstellen",
+      "none": "Noch keine Links.",
+      "unavailable": "Links brauchen ein Konto und eine Verbindung.",
+      "created": "Erstellt am #",
+      "copy": "Link kopieren",
+      "delete": "Link löschen",
+      "delete_confirm": "Diesen Link löschen? Er funktioniert sofort nicht mehr."
+    },
+    "backup": {
+      "_": "Datensicherung",
+      "intro": "Alle deine Daten in einer Datei, bereit zum Wiederherstellen.",
+      "contents": {
+        "glucose": "Kompletter Glukoseverlauf",
+        "insulin": "Insulin, Sensoren und Pods",
+        "life": "Mahlzeiten, Sport und Gesundheit",
+        "settings": "Einstellungen und Kopplungen"
+      },
+      "hint": "Nicht verschlüsselt. Bewahre die Datei sicher auf.",
+      "export": "Backup exportieren",
+      "saved": "Backup gespeichert",
+      "failed": "Das Backup konnte nicht erstellt werden. Prüfe deine Internetverbindung und versuche es erneut.",
+      "loading": "Daten werden geladen…"
+    },
+    "activity_mode": {
+      "_": "Sportmodus",
+      "description": "So passt die Automatik die Abgabe an, solange ein Sportmodus läuft. Ausgeschaltet bleibt sie immer bei deinen normalen Werten. Alle Grenzen der automatischen Abgabe gelten weiter.",
+      "endurance_target": {
+        "_": "Zielwert",
+        "value": "# mg/dL"
+      },
+      "endurance_basal": {
+        "_": "Basal",
+        "value": "# %"
+      },
+      "strength_basal": {
+        "_": "Basal",
+        "value": "# %"
+      },
+      "enabled": "Sportmodus verwenden",
+      "on_overview": "Auswahl auf der Übersicht zeigen",
+      "pulse_threshold": {
+        "_": "Erkannt ab Puls",
+        "value": "ab # bpm"
+      },
+      "recovery_target": {
+        "_": "Zielwert",
+        "value": "# mg/dL"
+      },
+      "recovery_basal": {
+        "_": "Basal",
+        "value": "# %"
+      },
+      "recovery_hours": {
+        "_": "Dauer",
+        "value": "# Std."
+      },
+      "recovery_bolus": {
+        "_": "Vorschlag senken um",
+        "value": "# %"
+      },
+      "recovery_bolus_minutes": {
+        "_": "Ab einer Einheit von",
+        "value": "# Min."
+      },
+      "group": {
+        "endurance": "Ausdauer",
+        "endurance_info": "Läuft, solange du gehst, läufst oder Rad fährst. Die App erkennt das an deiner Bewegung oder an einem Puls über der Grenze. Die Automatik zielt dann höher und gibt weniger Basal.",
+        "strength": "Kraftsport",
+        "strength_info": "Läuft während eines Trainings aus deinen Routinen. Beim Heben steigt der Zucker oft, deshalb kann die Automatik hier mehr Basal geben. Jede Grenze der Automatik gilt weiter.",
+        "recovery": "Erholung nach Ausdauer",
+        "recovery_info": "Nach mindestens 20 Minuten Ausdauer bleibt dein Körper stundenlang empfindlicher für Insulin. So lange zielt die Automatik etwas höher und gibt etwas weniger Basal. Eine Dauer von 0 schaltet die Erholung aus.",
+        "recovery_bolus": "Bolusrechner in der Erholung",
+        "recovery_bolus_info": "Senkt in der Erholung den Vorschlag des Bolusrechners, aber nur nach einer zusammenhängenden Einheit von mindestens dieser Länge. Mehrere kurze Wege zählen nicht zusammen. 0 % schaltet es aus. Der Bolusrechner zeigt die Senkung an, und du kannst den Wert ändern."
+      }
+    },
+    "trash": "Papierkorb",
+    "band_vibration": {
+      "legend": "Doppelpuls heißt Unterzucker, Einzelpuls Überzucker. Vorwarnung einmal, Warnung zweimal, dringend dreimal. Die Pulse kommen einige Sekunden auseinander.",
+      "preview": "Muster am Armband abspielen"
+    },
+    "band_battery": {
+      "description": "Warnen, wenn der Akku der Fitbit Air schwach ist"
+    },
+    "group": {
+      "therapy": "Therapie",
+      "alerts": "Alarme",
+      "body": "Körper und Ziele",
+      "app": "App"
+    },
+    "appearance": "Sprache und Darstellung",
+    "notification_group": {
+      "display": "Anzeige",
+      "glucose": "Glukose",
+      "sensor": "Sensor",
+      "pump": "Pumpe",
+      "band": "Fitbit Air",
+      "training": "Training",
+      "statistics": "Statistik",
+      "sleep": "Schlaf"
+    },
+    "night": {
+      "_": "Nachtmodus",
+      "description": "Nachts vibrieren Warnungen und Vorwarnungen nur am Armband, das Handy bleibt still. Dringende Alarme klingeln immer. Erreicht die Vibration das Armband nicht, klingelt das Handy doch.",
+      "mode": {
+        "off": "Aus",
+        "on": "An",
+        "auto": "Automatisch"
+      },
+      "threshold": {
+        "_": "Puls, unter dem du schläfst",
+        "value": "unter # bpm"
+      },
+      "auto_hint": "Aktiv, wenn dein Puls 20 Minuten lang darunter liegt. Endet, sobald er deutlich steigt oder das Armband keinen Puls mehr liefert.",
+      "status": {
+        "asleep": "Gerade erkannt: Nacht",
+        "awake": "Gerade erkannt: wach"
+      }
+    },
+    "suggestions": {
+      "_": "Einstellungsvorschläge",
+      "description": "Eine KI liest Glukose, Mahlzeiten, Dosen und deine Einstellungen der letzten 30 Tage und gibt Hinweise, was du anpassen könntest. Nichts ändert sich, bis du selbst etwas übernimmst. Insulink ist kein Medizinprodukt: Besprich Änderungen mit deinem Diabetesteam.",
+      "advisory": "Nur Vorschläge. Nichts ändert sich, bis du sie übernimmst, und Insulink ist kein Medizinprodukt.",
+      "ai": {
+        "_": "KI fragen",
+        "privacy": "Sendet deine 24-Stunden-Einstellungen, Glukosestatistiken pro Tageszeit und die Vorschläge oben über deinen Insulink-Server an das Claude-Modell von Anthropic. Namen, Fotos und Mahlzeitenbeschreibungen werden nicht gesendet.",
+        "consent": "Ich bin einverstanden, diese Daten an Anthropic zu senden",
+        "ask": "KI nach Vorschlägen fragen",
+        "cancel": "Abbrechen",
+        "progress": "Das Modell wird gefragt, bisher # s. Das kann bis zu zwei Minuten dauern.",
+        "open_editor": "Editor öffnen",
+        "disclaimer": "KI-Vorschläge können falsch sein. Es wurde nichts geändert. Prüfe jede Änderung selbst und besprich sie mit deinem Diabetesteam.",
+        "error": {
+          "timeout": "Keine Antwort rechtzeitig. Prüfe die Verbindung und versuche es später erneut.",
+          "limit": "Die KI-Anfragen für heute sind aufgebraucht (fünf pro Tag). Versuche es morgen erneut.",
+          "unavailable": "Der Server konnte gerade keine Vorschläge vom Modell bekommen.",
+          "invalid": "Der Server hat die Anfrage als ungültig oder zu groß abgelehnt."
+        },
+        "setting": {
+          "basal": "Basalprofil",
+          "carb_ratio": "Mahlzeitenfaktor",
+          "correction_factor": "Korrekturfaktor",
+          "target": "Zielbereich",
+          "other": "Sonstiges",
+          "insulin_duration": "Wirkdauer"
+        },
+        "note": {
+          "mismatch": "Umgerechnet auf deinen echten aktuellen Wert.",
+          "limited": "Auf höchstens 20 % Abstand zu deinem aktuellen Wert begrenzt."
+        },
+        "adopt": "Übernehmen",
+        "adopted": "Übernommen",
+        "adopt_profile": "Profil übernehmen"
+      }
+    },
+    "weekly_summary": {
+      "description": "Wochenrückblick mit Einstellungsvorschlägen",
+      "day": {
+        "_": "Kommt am",
+        "mon": "Mo",
+        "tue": "Di",
+        "wed": "Mi",
+        "thu": "Do",
+        "fri": "Fr",
+        "sat": "Sa",
+        "sun": "So"
+      }
+    },
+    "sleep_summary": {
+      "description": "Die letzte Nacht melden, sobald der Schlaf angekommen ist"
+    }
+  },
+  "injection": {
+    "title": "Bolusrechner",
+    "carbs": "Kohlenhydrate",
+    "glucose": "Aktueller Glukosewert",
+    "active_insulin": "Aktives Insulin: # E bereits abgezogen",
+    "recovery_bolus": "Erholung nach langer Ausdauer: Vorschlag um # % gesenkt",
+    "carbs_tab": "Kohlenhydrate",
+    "products_tab": "Produkte",
+    "bolus": {
+      "_": "Bolus",
+      "value": "# E",
+      "unit": "E",
+      "exceeds_max": "Über dem Maximum von # E"
+    },
+    "products": {
+      "add": "Produkt hinzufügen",
+      "add_short": "Hinzufügen",
+      "saved": "Gespeicherte Produkte",
+      "carbs_column": "KH pro 100 g",
+      "empty": "Noch keine Produkte gewählt",
+      "total": "KH gesamt",
+      "carbs": "KH",
+      "carbs_per_100": "# g KH / 100 g",
+      "amount": "Menge",
+      "servings": "Portionen",
+      "serving_one": "Portion",
+      "confirm": "Hinzufügen",
+      "search": "Produkte suchen",
+      "none": "Keine passenden Produkte",
+      "pick": "Produkt wählen"
+    },
+    "confirm": {
+      "to_pump": "an #",
+      "button": "Bestätigen",
+      "reason": "Bolus mit Fingerabdruck bestätigen",
+      "failed": "Authentifizierung fehlgeschlagen",
+      "button_pump": "Bolus an Pumpe senden",
+      "no_pump": "Keine Pumpe verbunden. Die Dosis wird nur eingetragen, nicht abgegeben. Spritze sie selbst.",
+      "button_log_only": "Nur eintragen"
+    },
+    "active_insulin_pump": "davon # E aus der Pumpe, nicht selbst gespritzt",
+    "photo": {
+      "take": "Mahlzeit fotografieren",
+      "failed": "Das Foto konnte nicht ausgewertet werden. Versuche es noch einmal oder trage die Kohlenhydrate selbst ein.",
+      "no_food": "Auf dem Foto wurde kein Essen erkannt.",
+      "limit": "Das Kontingent für die Bildanalyse ist aufgebraucht.",
+      "limit_reset": "Wieder verfügbar ab #, in ##. Bis dahin kannst du die Kohlenhydrate selbst eintragen.",
+      "limit_unknown": "Wann es wieder verfügbar ist, ist nicht bekannt. Bis dahin kannst du die Kohlenhydrate selbst eintragen.",
+      "limit_wait": "# Std. ## Min.",
+      "shutter": "Foto aufnehmen, halten für ein Video",
+      "analysing": "Wird analysiert",
+      "retake": "Neues Foto",
+      "no_camera": "Die Kamera konnte nicht geöffnet werden.",
+      "other": "Sonstiges",
+      "manual": "Manuell",
+      "light": "Licht",
+      "fewer": "Ein Stück weniger",
+      "more": "Ein Stück mehr",
+      "other_open": "Weitere Lebensmittel zeigen",
+      "edit": "Lebensmittel bearbeiten",
+      "other_close": "Weitere Lebensmittel ausblenden",
+      "step": {
+        "looking": "Schaue mir das Foto an",
+        "searching": "Suche online: #",
+        "estimating": "Schaue mir # an"
+      },
+      "uploading": "Wird hochgeladen: #%",
+      "remaining": " · noch etwa # s",
+      "almost": " · gleich fertig",
+      "service": {
+        "channel": "Analyse von Mahlzeitfotos",
+        "text": "Dein Mahlzeitfoto wird analysiert. Du kannst die App verlassen."
+      }
+    },
+    "split": {
+      "_": "Verzögert abgeben",
+      "info": "Für Getränke oder Mahlzeiten, die langsam ins Blut gehen. Ein Teil geht sofort an die Pumpe, der Rest alle 15 Minuten in kleinen Teilen. Die Teile laufen auch bei geschlossener App weiter und zählen schon vorher als aktives Insulin. Ist die Glukose niedrig oder fällt sie in den Unterzucker, wird der Rest gestoppt.",
+      "now": "Sofort",
+      "over": "Rest verteilt über",
+      "summary": "# E sofort, # E über # min verteilt",
+      "needs_service": "Nur möglich, solange der Hintergrunddienst läuft: Er gibt die späteren Teile ab.",
+      "percent": "# %",
+      "minutes": "# min"
+    },
+    "active_insulin_planned": "davon # E noch geplant, verzögerter Bolus"
+  },
+  "service": {
+    "connecting": "Verbinde…",
+    "channel": {
+      "name": "Glukose-Verbindung",
+      "description": "Hält die Verbindung zum Sensor im Hintergrund aufrecht und zeigt den aktuellen Wert."
+    },
+    "running": "Läuft im Hintergrund",
+    "glucose": "Aktueller Glukosewert"
+  },
+  "alarm": {
+    "channel": {
+      "low_warning": {
+        "name": "Warnung bei niedrigem Zucker",
+        "desc": "Warnung bei niedrigem Zuckerwert."
+      },
+      "low_urgent": {
+        "name": "Alarm bei niedrigem Zucker",
+        "desc": "Starker Alarm bei kritisch niedrigem Zuckerwert."
+      },
+      "high_warning": {
+        "name": "Warnung bei hohem Zucker",
+        "desc": "Warnung bei hohem Zuckerwert."
+      },
+      "high_urgent": {
+        "name": "Alarm bei hohem Zucker",
+        "desc": "Starker Alarm bei kritisch hohem Zuckerwert."
+      },
+      "warning": {
+        "name": "Zucker-Warnung",
+        "desc": "Leichte Warnung bei grenzwertigem Zuckerwert."
+      },
+      "training_detected": {
+        "name": "Training erkannt",
+        "desc": "Hinweis, wenn automatisch ein Training erkannt wurde."
+      },
+      "advisory": {
+        "name": "Vorwarnung",
+        "desc": "Frühwarnung mit Gegenmaßnahme bei drohendem Über-/Unterzucker."
+      },
+      "warning_silent": {
+        "name": "Zucker-Warnung (stumm)",
+        "desc": "Leichte Warnung bei grenzwertigem Zuckerwert, ohne Ton."
+      },
+      "pod_alarm": {
+        "name": "Pod-Alarme",
+        "desc": "Der Pod hat die Insulinabgabe gestoppt."
+      },
+      "weekly_summary": {
+        "name": "Wochenrückblick",
+        "desc": "Jeden Montagmorgen eine kurze Zusammenfassung der vergangenen Woche."
+      },
+      "sleep_summary": {
+        "name": "Schlafbericht",
+        "desc": "Die letzte Nacht, sobald sie aus Health Connect angekommen ist"
+      }
+    },
+    "advisory": {
+      "low_title": "Unterzucker droht",
+      "high_title": "Überzucker droht",
+      "forecast": "Jetzt #, in ## min ~###",
+      "carbs_action": "# g KH verbuchen",
+      "bolus_action": "# E abgeben",
+      "outcome_title": "Vorwarnung",
+      "carbs_logged": "# g KH verbucht.",
+      "bolus_done": "# E abgegeben und verbucht.",
+      "bolus_failed": "Insulin wurde nicht abgegeben. Bitte in der App prüfen.",
+      "expired": "Der Vorschlag war nicht mehr aktuell. Es wurde nichts übernommen.",
+      "failed": "Aktion fehlgeschlagen. Bitte in der App prüfen."
+    },
+    "meal_bolus": {
+      "title": "Noch kein Bolus zum Essen",
+      "body": "Du hast # g KH fotografiert, aber kein Insulin abgegeben.",
+      "handled": "Dieses Essen hat seinen Bolus schon. Es wurde nichts abgegeben."
+    },
+    "low": {
+      "title": "Zucker niedrig"
+    },
+    "low_urgent": {
+      "title": "⚠️ Zucker SEHR niedrig"
+    },
+    "high": {
+      "title": "Zucker hoch"
+    },
+    "high_urgent": {
+      "title": "⚠️ Zucker SEHR hoch"
+    },
+    "connection_lost": {
+      "title": "Verbindung verloren",
+      "body": "Seit über 15 min kein Wert vom Sensor. Bring dein Handy näher."
+    },
+    "expiry": {
+      "title": "Sensor läuft bald ab",
+      "body": "Dein Sensor läuft in etwa # h ab. Bereite einen neuen vor."
+    },
+    "halftime": {
+      "title": "Sensor zur Hälfte aufgebraucht",
+      "body": "Dein Sensor hat die Hälfte seiner Laufzeit erreicht."
+    },
+    "pod": {
+      "expiry": {
+        "title": "Pod läuft ab",
+        "body": "Der Pod läuft in # Std. ab. Halte einen neuen bereit."
+      },
+      "expired": {
+        "title": "Pod abgelaufen",
+        "body": "Der Pod hat seine Laufzeit erreicht und gibt kein Insulin mehr ab. Wechsle ihn jetzt."
+      },
+      "reservoir": {
+        "title": "Reservoir niedrig",
+        "body": "Nur noch # E im Pod. Plane einen Wechsel."
+      },
+      "alarm": {
+        "title": "Pod-Alarm: Abgabe gestoppt",
+        "occlusion": "Der Pod meldet eine Verstopfung. Es wurde kein Insulin abgegeben. Pod wechseln.",
+        "empty": "Das Reservoir ist leer. Pod wechseln.",
+        "expired": "Der Pod ist abgelaufen und hat gestoppt. Pod wechseln.",
+        "infusion": "Der Pod meldet eine Abgabe-Abweichung. Was protokolliert ist, muss nicht dem entsprechen, was angekommen ist. Pod wechseln.",
+        "alert": "Eine Pod-Warnung blieb unquittiert und wurde eskaliert. Pod prüfen.",
+        "communication": "Der Pod hat die Funkverbindung abgebrochen. Pod prüfen.",
+        "fault": "Der Pod meldet einen internen Fehler und hat gestoppt. Pod wechseln."
+      },
+      "stopped": {
+        "title": "Pod gibt nichts ab",
+        "body": "Der Pod ist gestoppt, ohne dass du ihn gestoppt hast. Es läuft kein Basal. Prüfe den Pod."
+      },
+      "unreachable": {
+        "title": "Kein Kontakt zum Pod",
+        "body": "Seit # Minuten keine Verbindung. Der Pod gibt weiter ab, aber die App kann ihn nicht steuern oder stoppen."
+      },
+      "loop_stopped": {
+        "title": "Automatik beendet"
+      }
+    },
+    "band_battery": {
+      "title": "Akku der Fitbit Air schwach",
+      "body": "Deine Fitbit Air hat noch #%. Lade sie, damit Alarme weiter am Handgelenk ankommen."
+    },
+    "split_bolus": {
+      "title": "Verzögerter Bolus",
+      "lapsed": "Verzögerter Bolus abgebrochen: Ein Teil konnte nicht rechtzeitig abgegeben werden.",
+      "failed": "Verzögerter Bolus abgebrochen: Ein Teil wurde nicht abgegeben. Bitte in der App prüfen.",
+      "low": "Verzögerter Bolus abgebrochen: Die Glukose ist niedrig oder fällt in den Unterzucker. Der Rest wurde nicht abgegeben.",
+      "meal_gone": "Verzögerter Bolus abgebrochen: Die Mahlzeit dazu ist nicht mehr eingetragen. Der Rest wurde nicht abgegeben.",
+      "unknown": "Verzögerter Bolus gestoppt: Ob ein Teil abgegeben wurde, ist unklar. Bitte den Pod in der App prüfen, bevor du nachspritzt."
+    },
+    "stuck_value": {
+      "title": "Sensorwert unverändert",
+      "body": "Der Sensor meldet # seit ## unverändert. Er liefert womöglich falsche Werte. Prüfe mit einem Blutzuckertest, bevor du danach handelst."
+    },
+    "sleep_summary": {
+      "title": "Letzte Nacht",
+      "body": "Du hast # geschlafen."
+    }
+  },
+  "hba1c": {
+    "_": "HbA1c",
+    "add": "HbA1c notieren",
+    "edit": "HbA1c bearbeiten",
+    "history": "Verlauf",
+    "measured_at": "Gemessen am",
+    "mmol_per_mol": "IFCC",
+    "average_glucose": "Ø Glukose",
+    "empty": "Noch kein HbA1c-Wert notiert.",
+    "delete_confirm": "Diesen HbA1c-Wert löschen?"
+  },
+  "vendor_keys": {
+    "missing": "Herstellerschlüssel fehlen. Dieser Build kann sich nicht koppeln mit: #. Lege assets/vendor_keys/vendor_keys.json an und baue die App neu."
+  },
+  "scan": {
+    "torch_on": "Licht einschalten",
+    "torch_off": "Licht ausschalten"
+  },
+  "daily_history": {
+    "of": "von #",
+    "percent": "# %",
+    "goal_reached": "Ziel erreicht",
+    "goal": "Ziel #",
+    "axis_today": "heute",
+    "empty_range": "Keine Daten in diesem Zeitraum"
+  },
+  "activity_mode": {
+    "_": "Sportmodus",
+    "auto": "Auto",
+    "normal": "Normal",
+    "endurance": "Ausdauer",
+    "strength": "Kraft",
+    "source": {
+      "none": "kein Training erkannt",
+      "manual": "von Hand gewählt bis #",
+      "workout": "Routine läuft",
+      "recording": "Training wird aufgezeichnet",
+      "detected": "Training erkannt",
+      "pulse": "Puls über der Aktivitätsschwelle",
+      "recovery": "nach dem Training bis #"
+    },
+    "recovery": "Erholung"
+  },
+  "settings_review": {
+    "title": "Geänderte Einstellungen aus deinem Konto",
+    "hint": "Diese Werte wurden außerhalb dieses Handys geändert, zum Beispiel im Web Panel. Sie gelten erst, wenn du sie hier übernimmst.",
+    "discard": "Verwerfen",
+    "apply": "Übernehmen",
+    "reason": "Geänderte Einstellungen übernehmen",
+    "group": {
+      "dosing": "Bolus und Basal",
+      "targets": "Zielbereich",
+      "automation": "Automatik",
+      "alarms": "Alarme",
+      "locks": "Fingerabdruck-Abfragen"
+    }
+  },
+  "trash": {
+    "intro": "Gelöschte Einträge bleiben 30 Tage hier. Ein Tipp auf einen Eintrag zeigt Details, der Pfeil holt ihn zurück.",
+    "empty": "Der Papierkorb ist leer",
+    "restore": "Wiederherstellen",
+    "kind": {
+      "meal": "Mahlzeit",
+      "drink": "Getränk",
+      "weight": "Gewicht",
+      "hba1c": "HbA1c",
+      "cardio": "Ausdauertraining",
+      "workout": "Workout",
+      "routine": "Routine",
+      "exercise": "Übung",
+      "product": "Lebensmittel"
+    },
+    "detail": {
+      "time": "Zeitpunkt",
+      "deleted": "Gelöscht",
+      "carbs": "Kohlenhydrate",
+      "glucose": "Glukose",
+      "bolus": "Bolus",
+      "foods": "Lebensmittel",
+      "volume": "Menge",
+      "weight": "Gewicht",
+      "hba1c": "HbA1c",
+      "distance": "Distanz",
+      "duration": "Dauer",
+      "sets": "Sätze",
+      "name": "Name",
+      "items": "Übungen",
+      "brand": "Marke",
+      "protein": "Eiweiß",
+      "fat": "Fett",
+      "kcal": "Energie"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+=== CERT 1 (DEX03PG1, 494 byte) ===
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            2f:3c:52:b6:eb:08:70:10:46:d4:5d:78:ce:81:78:4c:9d:fe:52:40
+        Signature Algorithm: ecdsa-with-SHA256
+        Issuer: CN=DEX00PG1
+        Validity
+            Not Before: Oct 30 15:59:04 2020 GMT
+            Not After : Oct 27 15:59:04 2035 GMT
+        Subject: CN=DEX03PG1
+        Subject Public Key Info:
+            Public Key Algorithm: id-ecPublicKey
+                Public-Key: (256 bit)
+                pub:
+                    04:fb:1a:ca:21:d8:ae:ec:9a:4e:b5:1f:85:30:49:
+                    53:d9:77:a1:ad:56:97:99:25:0f:f8:63:98:7f:42:
+                    a3:cd:9f:a4:ff:57:1e:b5:68:bc:6c:39:62:77:c3:
+                    dc:b5:1d:ed:ae:e8:55:13:c8:0a:5c:44:35:53:8a:
+                    19:f5:a9:63:48
+                ASN1 OID: prime256v1
+                NIST CURVE: P-256
+        X509v3 extensions:
+            X509v3 Basic Constraints: critical
+                CA:TRUE
+            X509v3 Authority Key Identifier: 
+                9E:0F:1E:36:F3:F2:76:A7:01:FE:8E:88:3A:6E:26:A6:35:BD:6A:FC
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://crl.dp.saas.primekey.com/crl/DEX00PG1.crl
+                CRL Issuer:
+                  DirName:CN = DEX00PG1
+            X509v3 Subject Key Identifier: 
+                88:F6:1E:81:BC:4B:17:F0:5C:6B:1B:E2:99:1D:60:08:7C:CE:DD:79
+            X509v3 Key Usage: critical
+                Digital Signature, Certificate Sign, CRL Sign
+    Signature Algorithm: ecdsa-with-SHA256
+    Signature Value:
+        30:46:02:21:00:aa:69:cd:89:7e:c6:63:af:5f:9e:15:81:87:
+        df:68:51:ff:07:56:f0:0c:40:16:24:56:4f:81:a1:9f:5a:07:
+
+=== CERT 2 (leaf, 465 byte) ===
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            19:05:2f:cc:17:53:0b:fa:56:e4:9d:ca:fc:da:cf:85:3c:e5:ba:73
+        Signature Algorithm: ecdsa-with-SHA256
+        Issuer: CN=DEX03PG1
+        Validity
+            Not Before: Apr 14 10:28:14 2023 GMT
+            Not After : Apr 13 10:28:13 2025 GMT
+        Subject: CN=01,0000,0300LQECCzABAwAA,cioie3VbQ2hlZMjdUm5rgA
+        Subject Public Key Info:
+            Public Key Algorithm: id-ecPublicKey
+                Public-Key: (256 bit)
+                pub:
+                    04:51:18:c3:5e:9e:41:e7:e0:65:4f:ee:80:1c:52:
+                    a9:c5:df:c5:10:ef:09:59:7d:5c:ca:84:61:e4:af:
+                    9c:66:67:14:83:4f:2b:c9:03:f1:6f:ab:fc:45:75:
+                    5b:01:83:f1:a0:97:45:cd:ff:cb:4e:2f:79:9e:50:
+                    be:d9:a6:b5:8c
+                ASN1 OID: prime256v1
+                NIST CURVE: P-256
+        X509v3 extensions:
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            X509v3 Authority Key Identifier: 
+                88:F6:1E:81:BC:4B:17:F0:5C:6B:1B:E2:99:1D:60:08:7C:CE:DD:79
+            X509v3 Extended Key Usage: 
+                TLS Web Client Authentication, TLS Web Server Authentication
+            X509v3 Subject Key Identifier: 
+                D3:09:E7:5C:07:25:41:2D:7A:79:22:E3:AA:CF:B2:7F:7E:BD:6B:E0
+            X509v3 Key Usage: critical
+                Digital Signature, Key Encipherment
+    Signature Algorithm: ecdsa-with-SHA256
+    Signature Value:
+        30:44:02:20:48:d4:86:8c:f3:93:d9:04:41:01:b6:f0:7f:d6:
+        8d:7f:06:42:80:5f:85:da:74:e2:fe:9d:e8:dd:35:07:f0:27:
+        02:20:1c:d1:bf:7c:6c:7e:dd:59:43:5e:32:49:25:fc:f0:eb:
+        b3:ca:e2:11:0d:79:40:7c:77:aa:3b:93:b7:bc:04:cb

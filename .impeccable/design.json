@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T12:00:00+01:00",
+  "title": "Design System: GlucoFree",
+  "extensions": {
+    "colorMeta": {
+      "primary": {"role":"primary","displayName":"Menta GlucoFree","canonical":"#78E5BF","tonalRamp":["#153D31","#205C49","#317D64","#50A384","#78E5BF","#9CEBCF","#C0F2DF","#E6FAF2"]},
+      "widget-bg": {"role":"neutral","displayName":"Carbone widget","canonical":"#171B1B","tonalRamp":["#080A0A","#101313","#171B1B","#242A2A","#363D3D","#555D5D","#899191","#D9DEDC"]},
+      "surface-low": {"role":"neutral","displayName":"Contenitore basso","canonical":"#181B20","tonalRamp":["#090A0C","#121418","#181B20","#24282E","#363B43","#555B65","#89909A","#DCE0E5"]},
+      "text": {"role":"neutral","displayName":"Testo chiaro","canonical":"#EEF0F2","tonalRamp":["#17191B","#34383B","#555A5F","#777E84","#9BA2A8","#C2C7CB","#DEE1E4","#EEF0F2"]}
+    },
+    "shadows": [
+      {"name":"native-widget-elevation","value":"platform-provided soft elevation","purpose":"Keep the home widget visually distinct without competing with glucose data."}
+    ]
+  },
+  "narrative": {
+    "northStar":"Il compagno quotidiano rassicurante",
+    "overview":"GlucoFree rende consultabili le letture glicemiche, le tendenze e le attività quotidiane con un linguaggio visivo calmo e preciso. Le informazioni importanti devono essere riconoscibili in pochi secondi, senza trasformare la home del telefono in un pannello clinico denso.\n\nLa gerarchia usa il valore glicemico come dato principale, la tendenza come indicatore immediato e il grafico come contesto temporale. L’accento menta segnala i dati e i controlli scelti; superfici neutre, tipografia di sistema e collegamenti con icone mantengono leggibile il contenuto.",
+    "keyCharacteristics":["Clinico e rassicurante","Densità adattiva","Icone con etichette brevi e nomi accessibili completi","Personalizzazione dei widget indipendente dal tema app"],
+    "rules":[
+      {"name":"The Contrast Floor Rule","body":"Lo sfondo configurabile non scende sotto il 60% di opacità; in ogni stato il testo mantiene una tinta distinta dallo sfondo.","section":"colors"},
+      {"name":"The Stable Number Rule","body":"I valori glicemici usano cifre tabulari e restano su una sola riga.","section":"typography"}
+    ],
+    "dos":["Do dare priorità a valore, tendenza e stato di aggiornamento.","Do usare icone coerenti con etichette brevi e nomi accessibili completi.","Do adattare grafico, testo e collegamenti alla dimensione reale del widget."],
+    "donts":["Don't usare lunghi nomi di pagina al posto delle icone nei widget compatti.","Don't comprimere gli assi del grafico o tagliare le etichette temporali.","Don't usare il colore da solo per comunicare direzione o stato della glicemia."]
+  }
+}
