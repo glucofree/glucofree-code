@@ -82,6 +82,7 @@ const cloudConfig = {
   CLOUDFLARE_ACCOUNT_ID: 'a'.repeat(32),
   CLOUDFLARE_API_TOKEN: 'test-token',
   RENDER_EXTERNAL_URL: 'https://glucofree.example',
+  GLUCOFREE_DISABLE_NUTRITION_LOOKUP: '1',
 };
 const cleanPng = Buffer.from(
   'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+a9kQAAAAASUVORK5CYII=',
@@ -144,7 +145,18 @@ test('anonymous meal uploads are validated and stripped of metadata before infer
   assert.equal(response.status, 200);
   assert.equal(response.headers.get('cache-control'), 'no-store');
   assert.equal(response.headers.get('access-control-allow-origin'), null);
-  assert.deepEqual(await response.json(), result);
+  assert.deepEqual(await response.json(), {
+    items: [{
+      name: 'Focaccia', grams: 55, portionUnit: 'g', carbsPer100g: 48,
+      carbsPerPortion: 26.4, nutritionVerification: 'estimated', estimated: true,
+      sources: [{
+        name: 'Riconoscimento e stima AI · Cloudflare',
+        url: 'https://developers.cloudflare.com/workers-ai/models/gemma-4-26b-a4b-it/',
+        carbsPer100g: 48, estimated: true,
+      }],
+    }],
+    question: null,
+  });
   assert.equal(calls, 1);
 });
 
@@ -157,9 +169,13 @@ test('an optional missing portion does not discard other recognized meal items',
   });
   const response = await request(meals, mealPost(null));
   assert.equal(response.status, 200);
-  assert.deepEqual(await response.json(), {
-    items: [{ name: 'Focaccia', grams: 55 }, { name: 'Tonno', grams: null }], question: null,
-  });
+  const body = await response.json();
+  assert.equal(body.question, null);
+  assert.deepEqual(body.items.map(({ name, grams, portionUnit, estimated }) =>
+    ({ name, grams, portionUnit, estimated })), [
+    { name: 'Focaccia', grams: 55, portionUnit: 'g', estimated: true },
+    { name: 'Tonno', grams: 100, portionUnit: 'g', estimated: true },
+  ]);
 });
 
 test('an incomplete model reply has a distinct client error', async t => {

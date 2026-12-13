@@ -70,7 +70,7 @@ function allowOpenFoodFactsSearch() {
   return true;
 }
 
-async function lookupNutritionSources(name, cancel) {
+async function lookupNutritionSources(name, cancel, env = process.env) {
   const timeout = AbortSignal.timeout(2_500);
   const signals = cancel ? [timeout, cancel] : [timeout];
   const signal = AbortSignal.any(signals);
@@ -139,10 +139,10 @@ async function lookupNutritionSources(name, cancel) {
   return (await Promise.all(requests)).filter(Boolean);
 }
 
-async function checkNutrition(items, cancel) {
+async function checkNutrition(items, cancel, env = process.env) {
   if (!items.length) return items;
   // Compare up to four visible items against both public nutrition datasets.
-  const results = await Promise.all(items.slice(0, 4).map(item => lookupNutritionSources(item.name, cancel)));
+  const results = await Promise.all(items.slice(0, 4).map(item => env.GLUCOFREE_DISABLE_NUTRITION_LOOKUP === '1' ? [] : lookupNutritionSources(item.name, cancel, env)));
   return items.map((item, index) => {
     const sources = results[index] ?? [];
     const values = sources.map(source => source.carbsPer100g);
@@ -271,7 +271,7 @@ export async function recognizeMeal({ photo, note = '' }, env = process.env, fet
 
   let result = await analyze(instructions);
   if (!result.items.length) result = await analyze(retryInstructions);
-  result.items = await checkNutrition(result.items, cancel);
+  result.items = await checkNutrition(result.items, cancel, env);
   if (result.items[0]?.nutritionVerification === 'conflict' && !result.question) {
     result.question = 'Le fonti nutrizionali non concordano: puoi controllare i carboidrati sull’etichetta?';
   }
