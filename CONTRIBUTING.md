@@ -1,10 +1,14 @@
 # Contributing to GlucoFree
 
 Thanks for your interest in GlucoFree, an open-source (GPL-3.0-only),
-all-in-one diabetes-care app: a Flutter app (`lib/`, `android/`, `ios/`)
-plus a Node.js server (`server/`). The public website is deployed
-separately; this repository does not publish GitHub Pages and the Flutter
-web target is not currently supported. GlucoFree is in alpha and not
+all-in-one diabetes-care app: a Flutter app (`lib/`, `android/`, `ios/`).
+The public website and the deployed Node.js backend live in the
+`glucofree/glucofree` repository, which Render serves at
+<https://glucofree.onrender.com> (landing page and backend together);
+this repository contains no website, does not publish GitHub Pages and
+the Flutter web target is not currently supported. The `server/`
+directory here is a reference copy with shared tests, not the deployed
+service; see `docs/BACKEND_DEPLOY.md`. GlucoFree is in alpha and not
 yet ready for general distribution, so expect fast-moving code and please
 discuss larger changes in an issue before investing significant work.
 

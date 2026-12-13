@@ -1,16 +1,25 @@
 # Backend deployment
 
-This repository contains the GlucoFree app and its Node.js backend. The
-public GlucoFree website is deployed separately: this repository does not
-publish GitHub Pages, and the backend root (`/`) returns a JSON status
-object instead of a website. `GET /healthz` is the health check.
+GlucoFree is split across two repositories:
 
-## Render
+- **`glucofree/glucofree-code`** (this repository): the Flutter app.
+  It contains no website and does not publish GitHub Pages.
+- **`glucofree/glucofree`**: the public website (`site/`), the Node.js
+  backend (`server/`) and `render.yaml`. Render deploys that repository
+  as a single web service at <https://glucofree.onrender.com>, serving
+  the landing page and the backend together.
 
-`render.yaml` defines the backend web service (`node server/hosted.mjs`,
-Node 24, health check `/healthz`). Deploy it as a Render Blueprint from
-this repository, then configure environment variables in Render — never in
-the repository:
+The `server/` directory in this repository is kept as a reference copy
+with shared tests; it is **not** what Render deploys. Deployment changes
+(landing page, backend behaviour in production, `render.yaml`) belong in
+`glucofree/glucofree`. In this copy the backend root (`/`) returns a
+JSON status object and `GET /healthz` is the health check.
+
+## Render service (in `glucofree/glucofree`)
+
+The Render service runs `node server/hosted.mjs` (Node 24, health check
+`/healthz`) from the `glucofree/glucofree` repository. Environment
+variables are configured in Render — never in either repository:
 
 | Variable | Purpose |
 | --- | --- |
@@ -20,12 +29,14 @@ the repository:
 | `CLOUDFLARE_ACCOUNT_ID` / `CLOUDFLARE_API_TOKEN` | Meal-photo recognition (optional) |
 | `USDA_FDC_API_KEY` | Nutrition lookup (optional) |
 
-Dexcom redirect URI: `https://<backend-origin>/api/cgm/dexcom/callback`.
+Dexcom redirect URI: `https://glucofree.onrender.com/api/cgm/dexcom/callback`.
+
+## Building the app against the backend
 
 Build the app against the deployed backend with:
 
 ```sh
-flutter build apk --debug --dart-define=CGM_BACKEND_URL=https://<backend-origin>
+flutter build apk --debug --dart-define=CGM_BACKEND_URL=https://glucofree.onrender.com
 ```
 
 Without `CGM_BACKEND_URL` the app still runs with local features and direct

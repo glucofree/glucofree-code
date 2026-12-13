@@ -19,8 +19,9 @@ function json(req, res, status, data) {
     .end(req.method === 'HEAD' ? undefined : JSON.stringify(data));
 }
 
-// This repository hosts only the backend API. The public GlucoFree website
-// is deployed separately, so non-API paths never serve static site files.
+// Reference copy: the deployed service (landing page + backend on Render,
+// glucofree.onrender.com) lives in the glucofree/glucofree repository.
+// This copy serves only the backend API, never static site files.
 function serveFallback(req, res) {
   const path = req.url.split('?')[0];
   if (path === '/healthz') {
