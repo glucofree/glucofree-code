@@ -53,7 +53,7 @@ void main() {
       final tone = find.byType(DropdownButton<AlertTone>);
       expect(
         tester.widget<DropdownButton<AlertMode>>(mode).value,
-        AlertMode.soundOnly,
+        AlertMode.soundAndVibration,
       );
       expect(
         tester.widget<DropdownButton<AlertTone>>(tone).value,

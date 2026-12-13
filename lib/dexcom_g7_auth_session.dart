@@ -10,7 +10,6 @@ import 'package:pointycastle/export.dart';
 import 'dexcom_g7_jpake.dart';
 
 const _g7Service = 'f8083532-849e-531c-c594-30f1f86a4ea5';
-const _g7Control = 'f8083534-849e-531c-c594-30f1f86a4ea5';
 const _g7Auth = 'f8083535-849e-531c-c594-30f1f86a4ea5';
 const _g7Jpake = 'f8083538-849e-531c-c594-30f1f86a4ea5';
 
@@ -29,12 +28,12 @@ class DexcomG7Credentials {
 /// packet decoding. Credentials are supplied by the app; they are never logged.
 class DexcomG7AuthSession {
   DexcomG7AuthSession({
-    required BleConnection connection,
+    required this._connection,
     required this.pairingCode,
     required this.credentials,
     this.onStatus,
     this.timeout = const Duration(seconds: 12),
-  }) : _connection = connection;
+  });
 
   final BleConnection _connection;
   final String pairingCode;

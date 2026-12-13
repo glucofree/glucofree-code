@@ -1,0 +1,11 @@
+title = "GlucoFree Gitleaks configuration"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Known non-secret test fixtures"
+regexes = [
+  "not-a-real-secret",
+  "test-token",
+]

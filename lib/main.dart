@@ -831,7 +831,7 @@ class _CgmAppState extends State<CgmApp> {
           }
         }
         if (useBle) {
-          return bleLocal!.history.toList();
+          return bleLocal.history.toList();
         }
         try {
           final archived = await _careHistory.readWindow(start, end);
@@ -1352,81 +1352,6 @@ class _CgmAppState extends State<CgmApp> {
     ]);
   }
 
-  Widget _aidexSettings(
-    BuildContext context,
-    DirectSensorConnection connection,
-  ) {
-    final theme = Theme.of(context);
-    return _pageContent([
-      Text('Connessioni', style: theme.textTheme.headlineMedium),
-      const SizedBox(height: 20),
-      _panel(context, [
-        Text('AiDEX / LinX', style: theme.textTheme.titleLarge),
-        const SizedBox(height: 8),
-        if (connection.supported) ...[
-          const Text(
-            'Inserisci il seriale di un sensore con una sessione già avviata.',
-          ),
-          const SizedBox(height: 12),
-          TextField(
-            controller: _serial,
-            enabled: !connection.busy,
-            textCapitalization: TextCapitalization.characters,
-            autocorrect: false,
-            enableSuggestions: false,
-            onChanged: (_) => connection.clearSearch(),
-            decoration: const InputDecoration(labelText: 'Numero di serie'),
-          ),
-          const SizedBox(height: 12),
-          Wrap(
-            spacing: 8,
-            runSpacing: 8,
-            children: [
-              OutlinedButton(
-                onPressed: connection.busy
-                    ? null
-                    : () {
-                        FocusScope.of(context).unfocus();
-                        connection.search(_serial.text);
-                      },
-                child: const Text('Cerca sensore'),
-              ),
-              if (connection.canConnect)
-                FilledButton(
-                  onPressed: connection.connect,
-                  child: const Text('Abbina sensore'),
-                ),
-              if (connection.hasSession)
-                OutlinedButton(
-                  onPressed: connection.disconnect,
-                  child: const Text('Disconnetti'),
-                ),
-            ],
-          ),
-          const SizedBox(height: 12),
-        ],
-        Semantics(
-          liveRegion: true,
-          child: _statusTag(
-            context,
-            Icons.bluetooth_rounded,
-            connection.status,
-          ),
-        ),
-      ]),
-      const SizedBox(height: 16),
-      _accountPanel(context),
-      const SizedBox(height: 16),
-      _panel(context, [FollowerServicesPanel(service: _workspaceService)]),
-      if (widget.clinical case final sync?) ...[
-        const SizedBox(height: 16),
-        _panel(context, [
-          ClinicalCloudPanel(sync: sync, history: connection.history),
-        ]),
-      ],
-    ]);
-  }
-
   Widget _accountStart(BuildContext context) {
     final theme = Theme.of(context);
     final colors = theme.colorScheme;
@@ -1886,10 +1811,14 @@ class _CgmAppState extends State<CgmApp> {
           ),
         ),
         const SizedBox(height: 6),
-        Row(
-          crossAxisAlignment: CrossAxisAlignment.baseline,
-          textBaseline: TextBaseline.alphabetic,
-          children: [
+        FittedBox(
+          fit: BoxFit.scaleDown,
+          alignment: Alignment.centerLeft,
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.baseline,
+            textBaseline: TextBaseline.alphabetic,
+            children: [
             Text(
               aidex == null ? latest.display(_unit) : _unit.format(latest.mgDl),
               style: TextStyle(
@@ -1902,20 +1831,21 @@ class _CgmAppState extends State<CgmApp> {
               ),
             ),
             const SizedBox(width: 8),
-            Text(
-              _unit.label,
-              style: theme.textTheme.titleMedium?.copyWith(
-                color: colors.onSurfaceVariant,
-                fontWeight: FontWeight.w600,
+              Text(
+                _unit.label,
+                style: theme.textTheme.titleMedium?.copyWith(
+                  color: colors.onSurfaceVariant,
+                  fontWeight: FontWeight.w600,
+                ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
         const SizedBox(height: 14),
         // Trend e stato su una riga
         Row(
           children: [
-            _statusTag(context, trendIcon, trend),
+            Flexible(child: _statusTag(context, trendIcon, trend)),
             const SizedBox(width: 10),
             Container(height: 20, width: 1, color: colors.outlineVariant),
             const SizedBox(width: 10),
@@ -2074,14 +2004,12 @@ class _CgmAppState extends State<CgmApp> {
         const SizedBox(height: 8),
       ],
       if (aidex != null) ...[
-        Text(aidex.status),
         if (!aidex.hasCurrentReading)
           const Text(
             'Il valore mostrato è storico. Attendi una nuova lettura.',
           ),
         const SizedBox(height: 8),
       ] else if (dexcomBleLocal != null) ...[
-        Text(dexcomBleLocal.status),
         if (!dexcomBleLocal.hasCurrentReading)
           const Text(
             'Il valore mostrato è storico. Attendi una nuova lettura.',
@@ -2471,10 +2399,16 @@ class _CgmAppState extends State<CgmApp> {
       alert == DemoAlert.urgentLow || (!_advanced || _enabled[alert]!);
 
   AlertMode _alertMode(DemoAlert alert) =>
-      _advanced ? _modes[alert]! : AlertMode.soundAndVibration;
+      alert == DemoAlert.urgentLow || !_advanced
+      ? AlertMode.soundAndVibration
+      : _modes[alert]!;
 
-  AlertTone _alertTone(DemoAlert alert) =>
-      _advanced ? _tones[alert]! : AlertTone.bell;
+  AlertTone _alertTone(DemoAlert alert) {
+    if (!_advanced) {
+      return alert == DemoAlert.urgentLow ? AlertTone.urgent : AlertTone.bell;
+    }
+    return _tones[alert]!;
+  }
 
   (String, String)? _localTone(DemoAlert alert) {
     if (!_advanced || _tones[alert] != AlertTone.local) return null;
@@ -3137,7 +3071,7 @@ class _CgmAppState extends State<CgmApp> {
                             child: Text(item.label),
                           ),
                       ],
-                      onChanged: !_advanced || !configuredEnabled
+                      onChanged: !_advanced || urgent || !configuredEnabled
                           ? null
                           : (item) {
                               if (item == null) return;

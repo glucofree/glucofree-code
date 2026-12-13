@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-only
 
 import 'dart:async';
-import 'dart:typed_data';
 
 import 'package:cgm_ble/cgm_ble.dart';
 import 'package:cgm_core/cgm_core.dart' as cgm;
@@ -16,9 +15,8 @@ const _g7ServiceUuid = 'f8083532-849e-531c-c594-30f1f86a4ea5';
 class DexcomG7Session implements cgm.CgmSession {
   DexcomG7Session({
     required cgm.DiscoveredSensor sensor,
-    required BleConnection connection,
+    required this._connection,
   }) : _sensor = sensor,
-       _connection = connection,
        _snapshot = cgm.CgmSessionSnapshot(
          stage: cgm.CgmSyncStage.connecting,
          statusText: 'Collegamento a ${sensor.displayName}',
@@ -35,7 +33,6 @@ class DexcomG7Session implements cgm.CgmSession {
   final StreamController<cgm.CgmSessionSnapshot> _snapshotController;
   final List<StreamSubscription<List<int>>> _subscriptions = [];
   bool _closed = false;
-  Uint8List? _sessionKey;
 
   @override
   cgm.DiscoveredSensor get sensor => _sensor;
@@ -75,7 +72,7 @@ class DexcomG7Session implements cgm.CgmSession {
     );
 
     try {
-      _sessionKey = await auth.authenticate();
+      await auth.authenticate();
       await _subscribeGlucose();
       _setSnapshot(
         _snapshot.copyWith(
@@ -185,7 +182,9 @@ class DexcomG7Session implements cgm.CgmSession {
   @override
   Future<void> disconnect() async {
     _closed = true;
-    for (final sub in _subscriptions) await sub.cancel();
+    for (final sub in _subscriptions) {
+      await sub.cancel();
+    }
     _subscriptions.clear();
     await _snapshotController.close();
     try {

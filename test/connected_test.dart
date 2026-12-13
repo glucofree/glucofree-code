@@ -271,7 +271,8 @@ void main() {
         find.widgetWithText(NavigationDestination, 'Preferenze'),
       );
       await tester.pumpAndSettle();
-      await tester.tap(find.widgetWithText(ChoiceChip, 'Chiaro'));
+      final lightTheme = find.widgetWithText(ChoiceChip, 'Chiaro').first;
+      await tester.tap(lightTheme);
       final unit = find.widgetWithText(ChoiceChip, 'mmol/L');
       await Scrollable.ensureVisible(tester.element(unit), alignment: .35);
       await tester.pumpAndSettle();
@@ -288,9 +289,12 @@ void main() {
         find.widgetWithText(NavigationDestination, 'Preferenze'),
       );
       await tester.pumpAndSettle();
+      expect(preferences.getBool('light'), isTrue);
       expect(
         tester
-            .widget<ChoiceChip>(find.widgetWithText(ChoiceChip, 'Chiaro'))
+            .widget<ChoiceChip>(
+              find.widgetWithText(ChoiceChip, 'Chiaro').first,
+            )
             .selected,
         isTrue,
       );
@@ -462,7 +466,9 @@ void main() {
         'Verde acqua predefinito',
       );
       expect(tester.widget<ChoiceChip>(defaultAccent).selected, isFalse);
-      expect(find.widgetWithText(ChoiceChip, 'Corallo'), findsNothing);
+      final coralWidgetAccent = find.widgetWithText(ChoiceChip, 'Corallo');
+      expect(coralWidgetAccent, findsOneWidget);
+      expect(tester.widget<ChoiceChip>(coralWidgetAccent).selected, isFalse);
 
       await tester.tap(
         find.widgetWithText(OutlinedButton, 'Personalizza colore dell’app'),

@@ -5,7 +5,6 @@ import 'dart:async';
 import 'package:cgm_ble/cgm_ble.dart';
 import 'package:cgm_ble_flutter/cgm_ble_flutter.dart';
 import 'package:cgm_core/cgm_core.dart' as cgm;
-import 'package:flutter/foundation.dart';
 
 import 'dexcom_g7_session.dart';
 

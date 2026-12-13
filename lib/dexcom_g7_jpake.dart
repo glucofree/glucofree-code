@@ -90,8 +90,9 @@ class DexcomG7Jpake {
     }
     final x2s = (_x2 * _pass) % _domain.n;
     final point = _multiply(_subtract(cert.$1, _multiply(g4, x2s)), _x2);
-    if (point.isInfinity)
+    if (point.isInfinity) {
       throw const FormatException('Invalid G7 shared point');
+    }
     final digest = _sha256(_xBytes(point));
     _key = Uint8List.fromList(digest.sublist(0, 16));
     return Uint8List.fromList(_key!);
@@ -143,8 +144,9 @@ class DexcomG7Jpake {
       throw const FormatException('Invalid G7 EC point');
     }
     final proof = _integer(bytes.sublist(128, 160));
-    if (proof >= _domain.n)
+    if (proof >= _domain.n) {
       throw const FormatException('Invalid G7 proof scalar');
+    }
     return (first, second, proof);
   }
 
