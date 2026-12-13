@@ -187,22 +187,20 @@ same script and must be reviewed when those components change.
 
 | Action | Version | License |
 |---|---:|---|
-| actions/checkout | v5 | MIT |
-| actions/setup-node | v4 | MIT |
-| actions/configure-pages | v5 | MIT |
-| actions/upload-pages-artifact | v4 | MIT |
-| actions/deploy-pages | v4 | MIT |
+| actions/checkout | v7 | MIT |
+| actions/setup-node | v7 | MIT |
 | subosito/flutter-action | v2 | MIT |
-| gitleaks/gitleaks-action | v2 | MIT (Gitleaks itself MIT; check action terms for organisation use) |
+| actions/setup-java | v4 | MIT |
+| actions/upload-artifact | v4 | MIT |
+| gitleaks/gitleaks-action | v3 | MIT (Gitleaks itself MIT; check action terms for organisation use) |
 
 ## Fonts and assets
 
 | Asset | License | Notes |
 |---|---|---|
 | Roboto (`assets/report/roboto-*.ttf`) | Apache-2.0 | License text in `assets/report/roboto_license.txt` |
-| Instrument Sans (`site/assets/instrument-sans.woff2`) | OFL-1.1 | License text in `site/assets/instrument-sans-OFL.txt` |
 | Alert sounds (`assets/sounds/*.wav`, `android/app/src/main/res/raw/monitor_*.wav`) | UNKNOWN | Origin not documented in repo — confirm author/license before distribution |
-| App icons, widget previews, launch images, site/web icons (PNG/ICO) | UNKNOWN | Presumed project artwork; confirm authorship/license and record it here |
+| App icons, widget previews, launch images (PNG/ICO) | UNKNOWN | Presumed project artwork; confirm authorship/license and record it here |
 | Dexcom intermediate CA certificate (`certs/dexcom_cert1.pem/.der`) | UNKNOWN / vendor material | Public certificate, not a private key; origin and redistribution terms to confirm via Dexcom partner process (see `certs/README.md`) |
 
 ## Items to verify

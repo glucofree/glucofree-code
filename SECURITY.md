@@ -70,10 +70,13 @@ There is currently no bug-bounty programme.
 
 In scope:
 
-- The Flutter app in `lib/`, `android/`, `ios/` and `web/`.
-- The Node.js server in `server/` (Dexcom OAuth proxy, meal recognition,
-  optional clinical sync).
-- The public website in `site/`.
+- The Flutter app in `lib/`, `android/` and `ios/`.
+- The Node.js server code in `server/` (Dexcom OAuth proxy, meal
+  recognition, optional clinical sync), kept here as a reference copy.
+- The public website and the deployed backend live in the
+  `glucofree/glucofree` repository (Render, glucofree.onrender.com) and
+  are out of scope for this repository; report website or deployed
+  service issues through the project contact above.
 - Repository and CI configuration (`.github/`, dependency and secret
   scanning).
 

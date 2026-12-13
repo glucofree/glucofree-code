@@ -217,7 +217,7 @@ Depending on build configuration and which optional features are used:
 | Service | What it receives | When |
 | --- | --- | --- |
 | Dexcom API (sandbox/EU) | OAuth authorisation flow; server requests EGVs with the user's tokens | Only if the user connects Dexcom |
-| GlucoFree server (project-operated; reference deployment on Render, Frankfurt region in `render.yaml`) | Session identifiers; meal photo + note; clinical readings if sync is activated | Optional features above |
+| GlucoFree server (project-operated; deployed on Render at glucofree.onrender.com from the `glucofree/glucofree` repository, together with the public website) | Session identifiers; meal photo + note; clinical readings if sync is activated | Optional features above |
 | Upstash Redis | AES-256-GCM-encrypted Dexcom session payloads under hashed keys | Only if persistent sessions are configured |
 | Cloudflare Workers AI | Meal photo and note | Only when the user requests photo recognition |
 | Open Food Facts | Recognised food names (queries) | During photo recognition cross-check |
@@ -338,8 +338,8 @@ Project contact: **glucofree.project@gmail.com**.
       and export process, response times.
 - [ ] Full data export/portability decision; iOS backup behaviour.
 - [ ] Children/minimum-age decision.
-- [ ] Align the in-app/web privacy pages (`web/privacy.html`, site) with
-      this notice; provide the user-facing version in the language(s) of
-      distribution.
+- [ ] Align the website privacy page (in `glucofree/glucofree`) and any in-app
+      privacy text with this notice; provide the user-facing version in
+      the language(s) of distribution.
 - [ ] Professional privacy/legal review, and regulatory (for example MDR)
       assessment, before commercial distribution.
