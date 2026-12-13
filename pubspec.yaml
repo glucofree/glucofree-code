@@ -7,7 +7,7 @@ environment:
   flutter: '>=3.50.1'
 dependencies:
   audioplayers: 6.8.1
-  bluetooth_low_energy: 6.2.0
+  bluetooth_low_energy: 6.2.1
   cgm_aidex:
     path: third_party/openglucose/packages/cgm_aidex
   cgm_ble:
@@ -23,7 +23,7 @@ dependencies:
   http: 1.6.0
   image: ^4.13.1
   image_picker: ^1.2.4
-  material_ui: ^1.1.0
+  material_ui: ^1.13.0
   mobile_scanner: 7.5.0
   pdf: ^3.13.1
   pointycastle: ^4.0.0
