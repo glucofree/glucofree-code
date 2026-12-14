@@ -2,6 +2,8 @@
 
 **All-in-One Diabetes Care.**
 
+<img width="412" height="412" alt="NoBG-463" src="https://github.com/user-attachments/assets/758ffc33-719b-47c5-966c-72cc6f4b97aa" />
+
 ## **The Story**
 
 **GlucoFree** was founded in **Italy** in 2026 by **Paolo Giangregorio**, a young man with **type 1 diabetes**. Living with diabetes every day, Paolo has seen firsthand how diabetes care technologies can be **inconvenient, fragmented, difficult to use or limiting**.
