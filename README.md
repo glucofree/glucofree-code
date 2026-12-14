@@ -35,4 +35,3 @@ The original GlucoFree source code is distributed under the [GNU GPL version 3](
 - [Security policy](SECURITY.md) — how to report vulnerabilities privately.
 - [Privacy notice (draft)](PRIVACY.md) — what the current alpha does with data.
 - [Third-party licenses](docs/THIRD_PARTY_LICENSES.md) — dependency and asset inventory.
-- 
