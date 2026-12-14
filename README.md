@@ -1,5 +1,4 @@
 # **GlucoFree**
-
 **All-in-One Diabetes Care.**
 
 ## **The Story**
