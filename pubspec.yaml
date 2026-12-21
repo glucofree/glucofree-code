@@ -16,16 +16,16 @@ dependencies:
     path: third_party/openglucose/packages/cgm_ble_flutter
   cgm_core:
     path: third_party/openglucose/packages/cgm_core
-  file_picker: ^13.4.1
+  file_picker: ^13.6.3
   flutter:
     sdk: flutter
   flutter_secure_storage: 11.2.0
-  http: 1.6.0
+  http: 1.7.0
   image: ^4.13.1
   image_picker: ^1.2.4
-  material_ui: ^1.13.0
-  mobile_scanner: 7.5.0
-  pdf: ^3.13.1
+  material_ui: ^1.14.0
+  mobile_scanner: 7.5.1
+  pdf: ^3.14.0
   pointycastle: ^4.0.0
   shared_preferences: ^2.5.3
   url_launcher: 6.3.3
